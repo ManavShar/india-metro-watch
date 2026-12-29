@@ -1,4 +1,4 @@
-# India metro watch
+# India Metro Watch
 
 Tracks new metro lines across India: projects approved or started, and lines or sections opened. Every Mumbai line is shown in detail.
 
