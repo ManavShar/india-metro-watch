@@ -1,0 +1,89 @@
+{
+ "updates": {
+  "bengaluru|Pink Line|Suddagunte Palya to Nagawara": {
+   "target": "June 2027",
+   "was": "September 2027",
+   "reportedAt": "2026-12-07T08:00:00.000Z",
+   "updatedAt": "2026-12-29T08:23:23.761Z",
+   "sources": [
+    {
+     "title": "Bengaluru Metro Pink Line: Underground Trials Begin, 13.76-km Stretch Targets Mid-2027 Launch",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcEZQUDE5Y3pWMndsOXhrWEs2NGktcFFRSk5YRmhmUTd5cDFocl90ZnZQWmlqTzZCVWZRcHFMdmZqWFpSQ2haQVl5ZE1qQ2tvZTJTa3B0cm1kRHE2Q1ZiVFo0ck9rMUFtQUJGNDBNVGtERlZpT1ZHS19JX3c5SGhaVw?oc=5",
+     "name": "Metro Rail News"
+    },
+    {
+     "title": "Bengaluru Metro Pink Line underground trial runs begin; full corridor operations expected by mid-2027",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQkJWNlUyUXprVGx2SVd3b0FmMzlYanlzTUlUU2dMUVNxSy0wNWVFYzZEdlNrSTBIREw4Q3U2V0pjcnVNbVQ4dUZpWmNTOHNtVFdKM01fcmhDbzNZZjRGSXJ2VWI1N1A2UzRNeFRoc2dfWmRCbEU4RU5HYU9YQkMzeVJCWGRHa21LMUppOUNYejFOS203aDJvdXRTcXNIUHUzSUtsaS1TSHhjWlZKVEpiNDJJaWJJaTQ3WUw0Z2RYOWVVMXBsallJTGp4bkY0U1RrbzA1djlJUmVMNG5haVU3OUZCb3B4VzdIbUZxT1FpSWRCSDRFOGFuQ2ZxeFVsTGk5SC1hQVpaOW7SAY4CQVVfeXFMTU9KVTBYVFVyQllvUWVwMXM5Wk9UbUxjQ0tRQXBpdk83T2dZQ1gyV0tpR25LUVo4Zjl5anZyYXBtOUFNdS1HV1NzbC1HNGZqR3MzOVo3eEh0cnFaT3B5dGMtY3hkQkJsT0Jzd1RIYUR2dERrQ1pRb284UVJCMnY2cEU0TnFUaXBJYkROZFJJRmtYXzhXWF81WWQwTXFuc2RwOFlMX04yLWVvOGZTT3JwN0RLUWFaa3RPR2p0Vmdwc2g3VWFIQk5USVIxMlBHSnNvSmlxMDJoaDdWRW9QZ1VpV1o0YmgtdzVSeHpPWi0tUWZuQWNUbGd3R2kyZlNzMUVSR0x2M2RNN1NkVklfR1Zn?oc=5",
+     "name": "The Times of India"
+    },
+    {
+     "title": "Bengaluru Metro Pink Line underground section to be ready by June 2027; costs Rs 1,008 crore per km",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOb0FJNUlxak9uajVRcUhIeEx3Y1V4TUV1Zk9zZ3llc2VMamROd3ZpclZwWGRaVTllYllhWjA0bG1yUHd4bm1OTmpuM0dDMWxZVlJwLXpZYjBkRnRhV05XUkZPcFRmVlo4bWF1N1VuQllJV0NaZVQ1Mm1tMU54a3FhekNsYldhRkRDSGxNNTlMQ0Vra1ZSTmI3YVdhQUtEUFd5VTNyM3lsc2FKRXdiS0FxREFGc2sxWncxX3hzXzVvbm5SSHg4YmhSSWVXMFczemVZOHdSbW5LekhFd2hwLUw5aHJvbUJIQ0HSAewBQVVfeXFMUG9saHlPVy1rQ1BVdWhnNTdrUDE3QURmbWlPVU10OHdWYmlMc3IzZExZcURlUmliWi1ZcXMweHJkRnl6QmlXZDZRak9MT1Jxa0paWi1xRXhCLWljeE5OWjl2S1RMNmdiZFRkeXRQQk84am9yUF9zSHZJdjVualItSnRQV3Q1aElCS3NHMjlSRTVRaUJ2YmN3TkNaOHhJSUtRRnlEVnhBUEdnRHM3QmhPTzUwNHg3b1VOY2c0NWNhVTlUY29abURWZVV0WGhVMW1TRTR1T1cxdUthOFQzT0FJanZoZUNBdnFIS1JqLTI?oc=5",
+     "name": "Moneycontrol.com"
+    }
+   ]
+  }
+ },
+ "reports": [
+  {
+   "ids": [
+    "bengaluru|Pink Line|Suddagunte Palya to Nagawara"
+   ],
+   "target": "May 2027",
+   "title": "Bengaluru Metro Set to Begin Trials On Pink Line Underground Stretch, Eyes May 2027 Launch",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2dmNENkTnk5dVktWmFOWlNfUUt0MlJIVERYZnV6TlppdUVmZmYyZ2FQLW5ZdVlkamFENV90UnY1RHFnY3ZBWDNObWgyYTFvX0d6YUJTM21ISTk3MHgtZ0FNdktRM0Y0aVZud3pFcjZZaXVDMFRyTjFpOVJZTFlGYzMwZWhoV3ppSExwU3lZOXJYakxVQUhmdXl0cnVGckRCckZYOWQxVFRpWFJUNGFSZHQ1MTFoLUpnVVBxaDNKYldkd9IB0gFBVV95cUxNUjdqV3pPTnNmalZTS3ZiSG82ZEZsSkRyTU90V1MxamYxa3BVS0RZN05HVDVheG9xY3hKZ3JmSmY3TGRUeXpVQVlPdkNGNllWY1Z1VzVnT1BXUHo2ZEw0Y0ZvZHk1ei04anVTcFNjbm9iUXdsa0sxLTg5eTk4eUxONGN4aEtpbzNzTWNmbDA2N2tuM3NQMG5hSVI5VzFQVWd2WkE4Q3RaeTdzaHNLYXpoV1pJWEFqY0RLRGF4Vk5vYVZlSk51a2hjd0dDMWZSNTBDd2c?oc=5",
+   "name": "Swarajya",
+   "date": "2026-12-04T08:00:00.000Z"
+  },
+  {
+   "ids": [
+    "bengaluru|Pink Line|Suddagunte Palya to Nagawara"
+   ],
+   "target": "June 2027",
+   "title": "Bengaluru Metro Pink Line underground section to be ready by June 2027; costs Rs 1,008 crore per km",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOb0FJNUlxak9uajVRcUhIeEx3Y1V4TUV1Zk9zZ3llc2VMamROd3ZpclZwWGRaVTllYllhWjA0bG1yUHd4bm1OTmpuM0dDMWxZVlJwLXpZYjBkRnRhV05XUkZPcFRmVlo4bWF1N1VuQllJV0NaZVQ1Mm1tMU54a3FhekNsYldhRkRDSGxNNTlMQ0Vra1ZSTmI3YVdhQUtEUFd5VTNyM3lsc2FKRXdiS0FxREFGc2sxWncxX3hzXzVvbm5SSHg4YmhSSWVXMFczemVZOHdSbW5LekhFd2hwLUw5aHJvbUJIQ0HSAewBQVVfeXFMUG9saHlPVy1rQ1BVdWhnNTdrUDE3QURmbWlPVU10OHdWYmlMc3IzZExZcURlUmliWi1ZcXMweHJkRnl6QmlXZDZRak9MT1Jxa0paWi1xRXhCLWljeE5OWjl2S1RMNmdiZFRkeXRQQk84am9yUF9zSHZJdjVualItSnRQV3Q1aElCS3NHMjlSRTVRaUJ2YmN3TkNaOHhJSUtRRnlEVnhBUEdnRHM3QmhPTzUwNHg3b1VOY2c0NWNhVTlUY29abURWZVV0WGhVMW1TRTR1T1cxdUthOFQzT0FJanZoZUNBdnFIS1JqLTI?oc=5",
+   "name": "Moneycontrol.com",
+   "date": "2026-12-05T08:00:00.000Z"
+  },
+  {
+   "ids": [
+    "bengaluru|Pink Line|Suddagunte Palya to Nagawara"
+   ],
+   "target": "mid-2027",
+   "title": "Bengaluru Metro Pink Line Underground Trial Run Reaches Shivajinagar; Trials to Continue for 4–5 Months, Section Expected to Open by Mid-2027",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOOUp6OHpKWWROb0syR0VSVHF6ZXVRNFpLT1VoNGlTTmhmTDJhTjFXQmFSV1h3UWx6RE1wQlVOR244eEtTNUVGUjZUNE9faDFnSVdlbEtxY08xWUtydWVDWGlLTFRKWEt6LWUyaFUyZkFhcDU5OWRXeWp3N1lWUGNrQ1l1ZTcyQUZER0FIRmdCOHYwNEV4ZlF3bGR5RWRWRVZJSFoyNXYyTnZIQ3NFejJteDdIZGNmNjc5ak0zQ3ZCa05Mc0J6THU3ZWdhSWs5MUlncHZsa2RHcWcxTFd4bzNzSzd4b3BFR2ZQckFMeElQYno2OHhrN09pMDFGSmo?oc=5",
+   "name": "The Bengaluru Live",
+   "date": "2026-12-05T08:00:00.000Z"
+  },
+  {
+   "ids": [
+    "bengaluru|Pink Line|Suddagunte Palya to Nagawara"
+   ],
+   "target": "mid-2027",
+   "title": "Bengaluru Metro Pink Line: Underground Trials Begin, 13.76-km Stretch Targets Mid-2027 Launch",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcEZQUDE5Y3pWMndsOXhrWEs2NGktcFFRSk5YRmhmUTd5cDFocl90ZnZQWmlqTzZCVWZRcHFMdmZqWFpSQ2haQVl5ZE1qQ2tvZTJTa3B0cm1kRHE2Q1ZiVFo0ck9rMUFtQUJGNDBNVGtERlZpT1ZHS19JX3c5SGhaVw?oc=5",
+   "name": "Metro Rail News",
+   "date": "2026-12-07T08:00:00.000Z"
+  },
+  {
+   "ids": [
+    "bengaluru|Pink Line|Suddagunte Palya to Nagawara"
+   ],
+   "target": "mid-2027",
+   "title": "Bengaluru Metro Pink Line underground trial runs begin; full corridor operations expected by mid-2027",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQkJWNlUyUXprVGx2SVd3b0FmMzlYanlzTUlUU2dMUVNxSy0wNWVFYzZEdlNrSTBIREw4Q3U2V0pjcnVNbVQ4dUZpWmNTOHNtVFdKM01fcmhDbzNZZjRGSXJ2VWI1N1A2UzRNeFRoc2dfWmRCbEU4RU5HYU9YQkMzeVJCWGRHa21LMUppOUNYejFOS203aDJvdXRTcXNIUHUzSUtsaS1TSHhjWlZKVEpiNDJJaWJJaTQ3WUw0Z2RYOWVVMXBsallJTGp4bkY0U1RrbzA1djlJUmVMNG5haVU3OUZCb3B4VzdIbUZxT1FpSWRCSDRFOGFuQ2ZxeFVsTGk5SC1hQVpaOW7SAY4CQVVfeXFMTU9KVTBYVFVyQllvUWVwMXM5Wk9UbUxjQ0tRQXBpdk83T2dZQ1gyV0tpR25LUVo4Zjl5anZyYXBtOUFNdS1HV1NzbC1HNGZqR3MzOVo3eEh0cnFaT3B5dGMtY3hkQkJsT0Jzd1RIYUR2dERrQ1pRb284UVJCMnY2cEU0TnFUaXBJYkROZFJJRmtYXzhXWF81WWQwTXFuc2RwOFlMX04yLWVvOGZTT3JwN0RLUWFaa3RPR2p0Vmdwc2g3VWFIQk5USVIxMlBHSnNvSmlxMDJoaDdWRW9QZ1VpV1o0YmgtdzVSeHpPWi0tUWZuQWNUbGd3R2kyZlNzMUVSR0x2M2RNN1NkVklfR1Zn?oc=5",
+   "name": "The Times of India",
+   "date": "2026-12-06T08:00:00.000Z"
+  },
+  {
+   "ids": [
+    "mumbai|Line 9 (Red)|Kashigaon to Subhash Chandra Bose Stadium"
+   ],
+   "target": "January 2027",
+   "title": "Mumbai Metro Line 9: Dahisar–Mira-Bhayandar route to open in January 2027; Key details for commuters",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUVp4Q3BqeGpiQVVIVHVBTGxFV1NkVENXd2p0WDNBV2pEWkE1OXJlWGhWTktVQUlSV1VLMVFGdG05OG1sOGJJVFFrdVRVWnlieWhWc2VGbk5rblZzWXNkNE5vWUd5eERZRXRGNW90TnVkNF81cEkwQ09GRUktTDVXamhTZFZkZHA1Qlh3ZE9ZT0xlVHNPNjFDTjA3OW5UMWVtTFZaN0JWS0d5SGowaTRzd0ZvWU1qQ2VrTWJFZ1pCbTgwNUZXY3plS3ZFa1ZmZks2UmN0WGNLNGhFYWlFZUUyNmhXNGQ2ZFJYd3N0N29BZzNTVDhDZmpVMlN6c9IBgAJBVV95cUxNeTZuR1I5em1rcFFHdHhkak1kcDhkNmxXbzJ6Mkk0Y2lhbXFBLWk4NG5KR0tPN2JOaDdGd05XdXJWSkl6WEhMREdXMTFlVm02ZVhicFRfeWhqODREVENqVENhUzdqbVYtbDB4TUtkS3NPNDd0bDJQYlBBM0h4Mjh4VllZcWZLbVN3S1FmSkVleWQxcURrUU90bndUNFhfenNfalpWV0xzWkZaQUFoSEFuYWRjOGU2UFdIdFM5X0k5clBidThsVjBLNzZTY2RUcEQwLWowUjZ1NFUtY3JoeUg5MlJDVFFFaHFWMXBmaFpIaWJRM3dKVjBJUGt4czktU25i?oc=5",
+   "name": "Livemint",
+   "date": "2026-12-25T11:25:25.000Z"
+  }
+ ]
+}

@@ -20,10 +20,10 @@ test('every target in the data can be placed on the timeline', () => {
 
 test('rows are soonest first, grouped by line and target, without open sections', () => {
   const s = (name, status, target) => ({ name, status, target });
-  const { rows, undated } = upcoming([
+  const { rows, undated } = upcoming([{ id: 'x', lines: [
     { name: 'A', segments: [s('a1', 'building', '2030'), s('a2', 'open'), s('a3', 'approved')] },
     { name: 'B', segments: [s('b1', 'building', 'early 2027'), s('b2', 'building', 'early 2027')] },
-  ]);
+  ] }]);
   assert.deepEqual(rows.map((r) => r.sections), [['b1', 'b2'], ['a1']]);
   assert.deepEqual(undated.map((u) => u.section.name), ['a3']);
 });

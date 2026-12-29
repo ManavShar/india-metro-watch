@@ -1,6 +1,22 @@
 {
  "events": [
   {
+   "id": "2026-12-29-pune-progress-k5w4jn",
+   "kind": "progress",
+   "city": "pune",
+   "date": "2026-12-29T07:27:34.000Z",
+   "title": "Pune Infra In 2026: New Metro Line Opens, Industrial Corridors Take Shape; Major Projects Await Completion",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Pune Infra In 2026: New Metro Line Opens, Industrial Corridors Take Shape; Major Projects Await Completion",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeWNtUjFNcGFFQ0ltRWp5SDREcjRkcU1Gb2UycnNKZVlLQ0d6cktLNHBvOUZkUHcyRUhqQXE4c05RR0R2ajVnS2RpZEt2RmNySU81Q0d5N0tkMmQ1NFdLcE04R0dZTW92RXNobzFYeGY5di03T3JvTC11djFIbmtZLWFMRjU0dXFCenBqN0sySWFkaWppUGdqcGt5UlpMREtGTlRxcWZRRUJFRXdhWXpmX01HU21zQzQ1dng1TndYQWNwXzg4cGhROFNPeDVMZm40eHAzY2VIZ9IB3AFBVV95cUxOR21YUG96TUFXN1BRS2F2MXdjTXhHRHZPNndyNjk3b2hpMTFhaUp6LUtSMTdwQ3p4cHVKMnVpY3k5SjA5N1lud3NhTV90QVJHWFhmYjVFTXIzVnZGempDZnM2UUZwTHk0a2xfOWo3VVBlbWk0bmFYMks2N21QT2tqNU9yRlRSbnJqMnA1TkQ2dXo3MlNnNzJKUDNDeVBZa1V2LUV0dDNRM1FZNks3UWQxcXRyRi1xdWZib203ZWF0NjBuaVZfblY4NjI1ajUyS2J6TS1JMFVqYU5uSy12?oc=5",
+     "name": "Free Press Journal"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
    "id": "2026-12-29-bhopal-progress-12tao",
    "kind": "progress",
    "city": "bhopal",
@@ -12,6 +28,22 @@
      "title": "2-inch error: 10 Bhopal Metro pillars to be razed, contractor to bear Rs 14 crore cost",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaFY3X1c4RGVxaTVMMnhDQzVhaEc1OVRuWW80LUM1cjJCeC1sRXZEM2w0REd1TFpjOFowS2dnMTFlMThDR0xCM2ZudUJ1RmpLR1JHdF9MMUdLdDlFOVZXaFFSOWlFVk5oS2EzOXU3Yl90Ym41Tk9pZWpsLVd4bzE2dV8zRmdRVnJRdTQxTThNSnAxWlU2ZE1qQVB5RHhjMFluZm1FNWs2YkVjdGd0ZzdoejNMMnVTUXAwZmpLTTJrVTJlcEdKNlJMMnBkOEtMNVltWExUdmdyUdIB3AFBVV95cUxNV3hNMTNNdy1iWjZDTHhYSnhIZ2wwQVlzYXVKM0tJY2JoOVM0U3dPMXgtVXRad2kxSjBkdlkzSTVMX2RpSDFMS0xkTC1CZVRkT2J1emw2UGRGdWFVVHdDSVlWSmN5OUNfQnlmdkRYX0pPcm9DbnRmRVB4TWlIT2NBTjNGRk1jQUJHX3k3WGt3Q3h3dVJHeE9Ma1dCTDJtZldqaHFmWE9oSzU5OHZRUEdUcGtrX2ZsbERQSWc4TFkzTU5PNzhFTzNlVkVPdi1rU1h0VktkRi1iQlR1VGti?oc=5",
      "name": "Moneycontrol.com"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-chennai-progress-1dulmv1",
+   "kind": "progress",
+   "city": "chennai",
+   "date": "2026-12-29T06:51:42.000Z",
+   "title": "Central government releases ₹3,300 crore more for Chennai Metro Phase 2 to fast-track 2028 completion target",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Central government releases ₹3,300 crore more for Chennai Metro Phase 2 to fast-track 2028 completion target",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQy0yVTFyb1pxLV9vdGhmOWRpMVE4RHlld2Q5cU5DNnV0MGN6bTlVLVJuMlBacmxJR19zYzFBRGF0ZzFvMWlpd2xORl9Sa0pjTUNweEc5bFRzU0txOGY2WC1kcVZCdXpFRnFzQk9MZzhKLUlWTkM3alg0eFNYbE54MTV3NTRBYV9BcGl1TE1WQlBlYXpDakE1Mmx1clJhblljU1RlYnRNZmI2QlBjRnQwQ3kzTzByR1NGcHFFd0xfVHZPV1oxTHNHYjRSdkpGcHVhVG4zSjh3dEfSAegBQVVfeXFMUEgxM3E4R05sZ2JxVmUtQ0JDQjFIOVBOZms2N3BqVFFWQzF4MUR2ejBvbGZGUzhRRjdCZXh1MTZJSGVQenFZQ0U3eDJlTWQ1ZGxlM21EVXNZdjVwZ2pJWDZaLWZ4UjZZQXdoRXdGWXFYUUVzdjdVQ2FYbnNWUHlWUkJyUGY3cGtFR3hzZHdESEFHcU02dXJEX1lsYl9jdzBRcjktVlVLQ05tZ0d3Z2k2cDZJTlBGMzI4TFo5VU8tZ2pwTVhyRWlrNFdBby14MjNJNjd2a1ZqUU44a2drMkliYlVzMGdZUVlrZw?oc=5",
+     "name": "Swarajya"
     }
    ],
    "confirmedAt": null

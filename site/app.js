@@ -1,4 +1,4 @@
-import { upcoming } from './timeline.js';
+import { applyDates, upcoming } from './timeline.js';
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -36,14 +36,19 @@ const strip = (l) => `<div class="strip" style="--c:${/^#[\da-f]{6}$/i.test(l.co
 
 const lineRow = (l) => `<details class="line"><summary><div><h3>${esc(l.name)}</h3><small>${esc(l.route)}</small></div>${strip(l)}<span class="state">${state(l)}</span></summary>
 <div class="detail"><table><thead><tr><th>Section</th><th>Status</th><th>Opened or target</th><th class="num">km</th></tr></thead><tbody>${
-  l.segments.map((s) => `<tr><td>${esc(s.name)}</td><td>${STATUS[s.status]}</td><td>${s.date ? when(esc(s.date)) : s.target ? 'Target: ' + esc(s.target) : 'No date set'}</td><td class="num">${s.km ? km(s.km) : '–'}</td></tr>`).join('')
+  l.segments.map((s) => `<tr><td>${esc(s.name)}</td><td>${STATUS[s.status]}</td><td>${s.date ? when(esc(s.date)) : s.target ? 'Target: ' + esc(s.target) : 'No date set'}${newsNote(s.news)}</td><td class="num">${s.km ? km(s.km) : '–'}</td></tr>`).join('')
 }</tbody></table>${l.note ? `<p>${esc(l.note)}</p>` : ''}<p class="soft"><a href="${link(l.source)}" target="_blank" rel="noopener">Source</a></p></div></details>`;
 
 const color = (l) => (/^#[\da-f]{6}$/i.test(l.color) ? l.color : 'var(--ink)');
 
-function timeline(c, title) {
-  const { rows, undated } = upcoming(c.lines);
+const newsNote = (u) => (u ? `<small class="fromnews">${u.status === 'open' ? 'Marked open' : 'Date updated'} from the news on ${day(u.updatedAt)}${u.was ? `, was ${esc(u.was)}` : ''}: ${
+  u.sources.map((x) => `<a href="${link(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join(', ')}</small>` : '');
+
+function timeline(list, title, note = 'Reported targets, which often slip') {
+  const many = list.length > 1;
+  const { rows, undated } = upcoming(list);
   if (!rows.length && !undated.length) return '';
+  const label = (r) => (many ? `<a href="#/city/${esc(r.city.id)}">${esc(r.city.name)}</a>, ` : '') + esc(r.line.name);
   const now = new Date(), lastYear = Math.max(now.getFullYear() + 1, ...rows.map((r) => r.date.getFullYear()));
   const span = new Date(lastYear + 1, 0, 1) - now;
   const at = (d) => Math.min(100, Math.max(0, ((d - now) / span) * 100));
@@ -56,12 +61,13 @@ function timeline(c, title) {
   }
   const row = (r) => {
     const end = at(r.date), late = r.date < now, text = (late ? 'Was due ' : '') + r.target;
-    return `<li><div><h3>${esc(r.line.name)}</h3><small>${r.sections.map(esc).join('; ')}${r.status === 'approved' ? '. Approved, not yet being built' : ''}</small></div>
+    return `<li><div><h3>${label(r)}</h3><small>${r.sections.map(esc).join('; ')}${r.status === 'approved' ? '. Approved, not yet being built' : ''}</small>${newsNote(r.news)}</div>
 <div class="track" style="--c:${color(r.line)}">${grid}<div class="bar ${r.status}" style="width:${end}%"></div><b class="${end >= 42 ? 'in' : ''}" style="${end >= 42 ? `right:${100 - end}%` : `left:${end}%`}">${esc(text[0].toUpperCase() + text.slice(1))}</b></div></li>`;
   };
-  return `<section class="band next"><div class="head"><h2>${title}</h2><span class="soft">Reported targets, which often slip</span></div>${
+  return `<section class="band next"><div class="head"><h2>${title}</h2><span class="soft">${note}</span></div>${
     rows.length ? `<div class="years"><span></span><div>${years}</div></div><ul>${rows.map(row).join('')}</ul>` : ''}${
-    undated.length ? `<p class="soft"><b>No date announced:</b> ${undated.map((u) => `${esc(u.line.name)}, ${esc(u.section.name)}`).join('; ')}.</p>` : ''}</section>`;
+    undated.length ? `<details class="undated"${many ? '' : ' open'}><summary>No date announced: ${undated.length} ${undated.length === 1 ? 'section' : 'sections'}</summary><p class="soft">${
+      undated.map((u) => `${label(u)}: ${esc(u.section.name)}`).join('; ')}.</p></details>` : ''}</section>`;
 }
 
 const key = `<div class="key">${Object.entries(STATUS).map(([k, v]) => `<span><i class="${k}"></i>${v}</span>`).join('')}</div>`;
@@ -86,7 +92,7 @@ function home() {
   return `<section class="hero band"><p>${fresh ? `${fresh} new since your last visit. ` : ''}Latest ${KIND[latest.kind].toLowerCase()}, ${day(latest.date)}</p>
 <div class="lead"><h1><a href="${link(latest.sources[0].url)}" target="_blank" rel="noopener">${esc(latest.title)}</a></h1>${local ? `<div><p>In Mumbai: ${KIND[local.kind].toLowerCase()}, ${day(local.date)}</p><h2><a href="${link(local.sources[0].url)}" target="_blank" rel="noopener">${esc(local.title)}</a></h2></div>` : ''}</div>
 <div class="facts"><div><b>${big(sum(all, 'open'))} km</b>open in India</div><div><b>${big(sum(all, 'building'))} km</b>under construction</div><div><b>${top.filter((e) => e.kind === 'opening' && Date.now() - new Date(e.date) < 365 * 864e5).length}</b>openings in the last 12 months</div></div></section>
-${timeline(m, 'What opens next in Mumbai')}
+${timeline([m], 'What opens next in Mumbai')}
 <section class="band after"><div class="head"><h2>Mumbai, line by line</h2>${key}</div>${m.lines.map(lineRow).join('')}</section>
 <section class="band" style="padding-top:0"><div class="head"><h2>Latest new projects and openings</h2></div>${eventList(top.slice(0, 8), '')}<a class="more" href="#/updates">See all updates</a></section>`;
 }
@@ -97,7 +103,7 @@ function cityPage(id) {
   const s = segsOf(c), mine = events.filter((e) => e.city === id);
   return `<section class="hero band"><h1>${esc(c.name)}</h1><p>${esc(c.state)}${c.note ? '. ' + esc(c.note) : ''}</p>
 <div class="facts">${Object.keys(STATUS).map((k) => [sum(s, k), STATUS[k].toLowerCase()]).filter(([n]) => n).map(([n, t]) => `<div><b>${km(n)} km</b>${t}</div>`).join('')}</div></section>
-${timeline(c, 'What opens next')}
+${timeline([c], 'What opens next')}
 <section class="band after"><div class="head"><h2>Lines</h2>${key}</div>${c.lines.map(lineRow).join('') || '<p class="soft">No line details yet.</p>'}</section>
 <section class="band" style="padding-top:0"><div class="head"><h2>Updates</h2></div>${eventList(mine.slice(0, 40), 'No updates recorded yet.')}</section>`;
 }
@@ -106,7 +112,7 @@ function cities(root) {
   root.innerHTML = `<section class="band"><div class="head"><h1>All cities</h1>${key}</div>
 <div class="filters"><label>Search city or line<input id="q" type="search" autocomplete="off"></label>
 <label>Has lines that are<select id="st"><option value="">Any status</option>${Object.entries(STATUS).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></label></div>
-<ul class="cities" id="list"></ul></section>`;
+<ul class="cities" id="list"></ul></section><div id="when"></div>`;
   const max = Math.max(...lines.cities.map((c) => segsOf(c).reduce((t, x) => t + (x.km || 0), 0)));
   const draw = () => {
     const q = $('#q').value.trim().toLowerCase(), st = $('#st').value;
@@ -118,6 +124,7 @@ function cities(root) {
       const total = t.reduce((a, [, n]) => a + n, 0);
       return `<li><a href="#/city/${esc(c.id)}"><h3>${esc(c.name)}</h3><div class="strip" style="width:${Math.max(4, (total / max) * 100)}%">${t.map(([k, n]) => `<span class="seg ${k}" style="flex:${n}"></span>`).join('')}</div><span class="soft">${t.slice(0, 2).map(([k, n]) => `${km(n)} km ${STATUS[k].toLowerCase()}`).join(', ')}</span></a></li>`;
     }).join('') || '<li class="soft">No city matches. Try a shorter search.</li>';
+    $('#when').innerHTML = timeline(hit, hit.length > 1 ? 'What opens next, all cities' : `What opens next in ${esc(hit[0]?.name)}`);
   };
   $('#q').oninput = $('#st').onchange = draw;
   draw();
@@ -151,15 +158,16 @@ function route(moved) {
 }
 
 try {
-  let ev;
-  [lines, ev, status] = await Promise.all(['lines', 'events', 'status'].map(get));
+  let ev, dates;
+  [lines, ev, status, dates] = await Promise.all(['lines', 'events', 'status', 'dates'].map(get));
+  applyDates(lines.cities, dates.updates);
   events = ev.events;
   const stale = Date.now() - new Date(status.checkedAt) > 2 * 864e5;
   $('#checked').textContent = status.checkedAt
     ? `News last checked ${new Date(status.checkedAt).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}.${stale ? ' The daily check looks stuck.' : ''}`
     : 'The first daily news check has not run yet.';
   $('#checked').classList.toggle('warn', Boolean(status.checkedAt && stale));
-  $('#asof').textContent = `Line details were last reviewed ${day(lines.asOf)}. Lengths are approximate.`;
+  $('#asof').textContent = `Line details were last reviewed ${day(lines.asOf)}; opening dates also update from the news. Lengths are approximate.`;
   addEventListener('hashchange', () => route(true));
   route(false);
 } catch (err) {

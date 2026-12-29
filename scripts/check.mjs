@@ -2,6 +2,8 @@
 // Usage: node scripts/check.mjs [days=3] [--dry]
 import { readFile, writeFile } from 'node:fs/promises';
 import { parseRss, mergeItems } from './classify.mjs';
+import { updateDates } from './dates.mjs';
+import { applyDates } from '../site/timeline.js';
 
 const days = Number(process.argv.slice(2).find((a) => /^\d+$/.test(a)) || 3);
 const dry = process.argv.includes('--dry');
@@ -10,6 +12,9 @@ const load = async (name) => JSON.parse(await readFile(file(name), 'utf8'));
 
 const { cities } = await load('lines.json');
 const { events } = await load('events.json');
+const dates = await load('dates.json');
+// Sections already known to have opened must not be matched again.
+applyDates(cities, Object.fromEntries(Object.entries(dates.updates).filter(([, u]) => u.status === 'open')));
 
 const chunk = (list, n) => list.length ? [list.slice(0, n), ...chunk(list.slice(n), n)] : [];
 const google = (q) => `https://news.google.com/rss/search?q=${encodeURIComponent(`${q} when:${days}d`)}&hl=en-IN&gl=IN&ceid=IN:en`;
@@ -18,6 +23,8 @@ const feeds = [
   google('India metro ("foundation stone" OR "cabinet approves" OR "construction begins")'),
   google('metro line approved OR approves OR clears India'),
   google('Maharashtra metro line approves OR approved OR clears'),
+  google('India metro line ("to open" OR "to be operational" OR deadline OR delayed)'),
+  google('Mumbai metro line ("to open" OR "opening" OR deadline OR delayed)'),
   google('MMRDA metro line'),
   google('"Mumbai metro" line opens OR inaugurated OR approved'),
   google('MMRCL metro'),
@@ -60,12 +67,16 @@ if (failed.length > feeds.length / 2) {
 
 const now = new Date();
 const since = new Date(now - days * 864e5).toISOString();
-const result = mergeItems(events, items.filter((i) => i.date >= since && i.date <= now.toISOString()), cities, now);
+const fresh = items.filter((i) => i.date >= since && i.date <= now.toISOString());
+const result = mergeItems(events, fresh, cities, now);
+const found = updateDates(dates, fresh, result.events, cities, now);
 
 console.log(`Read ${items.length} headlines from ${feeds.length - failed.length}/${feeds.length} feeds. ${result.added} new entries.`);
 for (const e of result.confirmed) console.log(`CONFIRMED ${e.kind}: [${e.city}] ${e.title}`);
+for (const c of found.changed) console.log(`DATE ${c}`);
 
 if (!dry) {
+  await writeFile(file('dates.json'), JSON.stringify(found.store, null, 1) + '\n');
   await writeFile(file('events.json'), JSON.stringify({ events: result.events }, null, 1) + '\n');
   await writeFile(file('status.json'), JSON.stringify({ checkedAt: now.toISOString(), headlines: items.length, feedsFailed: failed.length, feeds: feeds.length }, null, 1) + '\n');
 }

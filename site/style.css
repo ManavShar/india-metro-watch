@@ -49,6 +49,10 @@ nav a[aria-current]{font-weight:800;box-shadow:inset 0 -4px var(--on-field)}
 .track b{position:absolute;top:50%;translate:0 -50%;padding:0 12px 0 10px;font-size:16px;line-height:1.2;white-space:nowrap}
 .track b.in{margin-right:12px;padding:1px 8px;border-radius:4px;background:var(--bg)}
 
+.fromnews{display:block;margin-top:3px;font-size:14px;line-height:1.35}
+.undated summary{cursor:pointer;font-weight:700;padding-block:10px;font-size:16px}
+#list+.next,#when .next{padding-top:0}
+
 /* Line strips: segment width follows its length in km */
 .line{border-top:1px solid var(--rule)}
 .line:last-child{border-bottom:1px solid var(--rule)}
