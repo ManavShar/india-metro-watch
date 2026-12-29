@@ -153,7 +153,7 @@ export function updateDates(store, items, events, cities, now = new Date()) {
       const event = s.status === 'building' && events.find((e) => e.kind === 'opening' && e.confirmedAt && e.city === city.id && now - new Date(e.confirmedAt) < 14 * DAY
         && e.sources.some((x) => x.title && findSections(x.title, city, { strict: true }).includes(id)));
       if (event) {
-        updates[id] = { status: 'open', date: event.date.slice(0, 10), was: s.target ?? null, updatedAt: now.toISOString(), sources: event.sources.slice(0, 3).map(({ title, url, name }) => ({ title, url, name })) };
+        updates[id] = { status: 'open', date: event.date.slice(0, 10), previous: updates[id]?.target ?? s.target ?? null, was: s.target ?? null, updatedAt: now.toISOString(), sources: event.sources.slice(0, 3).map(({ title, url, name }) => ({ title, url, name })) };
         changed.push(`${id}: open`);
       }
     }
@@ -170,10 +170,10 @@ export function updateDates(store, items, events, cities, now = new Date()) {
       const latest = agree[0].date;
       if (updates[id] && latest <= updates[id].reportedAt) break;
       if (shown && target !== shown && !(/\d{4}$/.test(shown) && !shown.includes(' to ') && inside(period(shown), period(target)))) {
-        updates[id] = { target, was: s.target ?? null, reportedAt: latest, updatedAt: now.toISOString(), sources: agree.slice(0, 3).map(({ title, url, name }) => ({ title, url, name })) };
+        updates[id] = { target, previous: shown, was: s.target ?? null, reportedAt: latest, updatedAt: now.toISOString(), sources: agree.slice(0, 3).map(({ title, url, name }) => ({ title, url, name })) };
         changed.push(`${id}: ${shown} -> ${target}`);
       } else if (!shown) {
-        updates[id] = { target, was: null, reportedAt: latest, updatedAt: now.toISOString(), sources: agree.slice(0, 3).map(({ title, url, name }) => ({ title, url, name })) };
+        updates[id] = { target, previous: null, was: null, reportedAt: latest, updatedAt: now.toISOString(), sources: agree.slice(0, 3).map(({ title, url, name }) => ({ title, url, name })) };
         changed.push(`${id}: none -> ${target}`);
       }
       break;

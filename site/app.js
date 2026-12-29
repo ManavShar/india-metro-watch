@@ -41,7 +41,7 @@ const lineRow = (l) => `<details class="line"><summary><div><h3>${esc(l.name)}</
 
 const color = (l) => (/^#[\da-f]{6}$/i.test(l.color) ? l.color : 'var(--ink)');
 
-const newsNote = (u, what) => (u ? `<small class="fromnews">${what || (u.status ? `Marked ${STATUS[u.status].toLowerCase()}` : 'Date updated')} from the news on ${day(u.updatedAt)}${u.was ? `, was ${esc(u.was)}` : ''}: ${
+const newsNote = (u, what) => (u ? `<small class="fromnews">${what || (u.status ? `Marked ${STATUS[u.status].toLowerCase()}` : 'Date updated')} from the news on ${day(u.updatedAt)}${u.previous ?? u.was ? `, was ${esc(u.previous ?? u.was)}` : ''}: ${
   u.sources.map((x) => `<a href="${link(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join(', ')}</small>` : '');
 
 function timeline(list, title, note = 'Reported targets, which often slip') {

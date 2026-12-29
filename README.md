@@ -6,7 +6,7 @@ Tracks new metro lines across India: projects approved or started, and lines or 
 
 - **Website**: a bar for every line showing which sections are open, under construction, approved or proposed, with dates, targets and lengths. Each city has a timeline of what opens next, soonest first. Search by city or line.
 - **Daily check**: a GitHub Action reads Google News and The Metro Rail Guy once a day at about 07:47 India time and adds what it finds to the site. It also updates opening dates, and marks a section open once its opening is confirmed. Newly approved lines add themselves, and proposed lines move to approved. Each change is labelled on the site with its sources.
-- **Alerts**: a scheduled task in Claude reads `site/data/events.json` each day and sends a message only when there is a newly confirmed project or opening.
+- **Alerts**: a scheduled task in Claude reads `site/data/events.json` each day and sends a message only when there is a newly confirmed project or opening, or when the date of a Mumbai line changes (`site/data/dates.json`).
 
 An opening or new project counts as confirmed when two different publishers report it. Trial runs, delays, targets and single-source reports appear under Updates > Everything, and never trigger an alert.
 

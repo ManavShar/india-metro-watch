@@ -67,7 +67,8 @@ test('one publisher is not enough; two are, even on different days', () => {
 test('newer reports replace older ones', () => {
   const { store } = updateDates({}, [A, B], [], make(), now);
   const later = ['P', 'Q'].map((s) => item('Mumbai Metro Line 9 Phase 2 to open by April 2027', s, '2027-01-10T06:00:00.000Z'));
-  assert.equal(updateDates(store, later, [], make(), new Date('2027-01-11')).store.updates[id].target, 'April 2027');
+  const u = updateDates(store, later, [], make(), new Date('2027-01-11')).store.updates[id];
+  assert.deepEqual([u.target, u.previous, u.was], ['April 2027', 'January 2027', 'December 2026']); // the last date shown, and the hand-kept one
 });
 
 test('a hand edit wins over an earlier update', () => {
