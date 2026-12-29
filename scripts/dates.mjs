@@ -47,7 +47,7 @@ function nextMonth(name, pub) {
 }
 
 const GENERIC = new Set('the and metro line road nagar junction station terminal bus stand depot stop sector airport east west north south central city stadium park gate chowk phase international extension circle naka cantonment railway new corridor'.split(' '));
-const wordsOf = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
+export const wordsOf = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
 
 function close(a, b) { // the same name, allowing one letter of difference in longer ones: Tughlakabad, Tughlaqabad
   if (a === b) return true;
@@ -58,7 +58,7 @@ function close(a, b) { // the same name, allowing one letter of difference in lo
 }
 
 /** Whether a headline names a place such as "Subhash Chandra Bose Stadium" or "Sector 51". */
-function names(title, place, cityWords) {
+export function names(title, place, cityWords) {
   const words = wordsOf(title), own = wordsOf(place);
   const special = own.filter((w) => w.length > 3 && !GENERIC.has(w) && !cityWords.has(w) && !/^\d+$/.test(w));
   if (special.length) return special.some((w) => words.some((x) => close(w, x)));
@@ -179,5 +179,5 @@ export function updateDates(store, items, events, cities, now = new Date()) {
       break;
     }
   }
-  return { store: { updates, reports }, changed };
+  return { store: { ...store, updates, reports }, changed };
 }

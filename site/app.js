@@ -1,4 +1,4 @@
-import { applyDates, upcoming } from './timeline.js';
+import { applyNews, upcoming } from './timeline.js';
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -37,11 +37,11 @@ const strip = (l) => `<div class="strip" style="--c:${/^#[\da-f]{6}$/i.test(l.co
 const lineRow = (l) => `<details class="line"><summary><div><h3>${esc(l.name)}</h3><small>${esc(l.route)}</small></div>${strip(l)}<span class="state">${state(l)}</span></summary>
 <div class="detail"><table><thead><tr><th>Section</th><th>Status</th><th>Opened or target</th><th class="num">km</th></tr></thead><tbody>${
   l.segments.map((s) => `<tr><td>${esc(s.name)}</td><td>${STATUS[s.status]}</td><td>${s.date ? when(esc(s.date)) : s.target ? 'Target: ' + esc(s.target) : 'No date set'}${newsNote(s.news)}</td><td class="num">${s.km ? km(s.km) : '–'}</td></tr>`).join('')
-}</tbody></table>${l.note ? `<p>${esc(l.note)}</p>` : ''}<p class="soft"><a href="${link(l.source)}" target="_blank" rel="noopener">Source</a></p></div></details>`;
+}</tbody></table>${l.note ? `<p>${esc(l.note)}</p>` : ''}${l.news ? `<p>${newsNote(l.news, 'Added automatically')}</p>` : ''}<p class="soft"><a href="${link(l.source)}" target="_blank" rel="noopener">Source</a></p></div></details>`;
 
 const color = (l) => (/^#[\da-f]{6}$/i.test(l.color) ? l.color : 'var(--ink)');
 
-const newsNote = (u) => (u ? `<small class="fromnews">${u.status === 'open' ? 'Marked open' : 'Date updated'} from the news on ${day(u.updatedAt)}${u.was ? `, was ${esc(u.was)}` : ''}: ${
+const newsNote = (u, what) => (u ? `<small class="fromnews">${what || (u.status ? `Marked ${STATUS[u.status].toLowerCase()}` : 'Date updated')} from the news on ${day(u.updatedAt)}${u.was ? `, was ${esc(u.was)}` : ''}: ${
   u.sources.map((x) => `<a href="${link(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join(', ')}</small>` : '');
 
 function timeline(list, title, note = 'Reported targets, which often slip') {
@@ -160,7 +160,7 @@ function route(moved) {
 try {
   let ev, dates;
   [lines, ev, status, dates] = await Promise.all(['lines', 'events', 'status', 'dates'].map(get));
-  applyDates(lines.cities, dates.updates);
+  applyNews(lines.cities, dates);
   events = ev.events;
   const stale = Date.now() - new Date(status.checkedAt) > 2 * 864e5;
   $('#checked').textContent = status.checkedAt

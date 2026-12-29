@@ -3,7 +3,8 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { parseRss, mergeItems } from './classify.mjs';
 import { updateDates } from './dates.mjs';
-import { applyDates } from '../site/timeline.js';
+import { updateLines } from './lines.mjs';
+import { applyNews } from '../site/timeline.js';
 
 const days = Number(process.argv.slice(2).find((a) => /^\d+$/.test(a)) || 3);
 const dry = process.argv.includes('--dry');
@@ -13,8 +14,7 @@ const load = async (name) => JSON.parse(await readFile(file(name), 'utf8'));
 const { cities } = await load('lines.json');
 const { events } = await load('events.json');
 const dates = await load('dates.json');
-// Sections already known to have opened must not be matched again.
-applyDates(cities, Object.fromEntries(Object.entries(dates.updates).filter(([, u]) => u.status === 'open')));
+const curated = structuredClone(cities);
 
 const chunk = (list, n) => list.length ? [list.slice(0, n), ...chunk(list.slice(n), n)] : [];
 const google = (q) => `https://news.google.com/rss/search?q=${encodeURIComponent(`${q} when:${days}d`)}&hl=en-IN&gl=IN&ceid=IN:en`;
@@ -69,10 +69,15 @@ const now = new Date();
 const since = new Date(now - days * 864e5).toISOString();
 const fresh = items.filter((i) => i.date >= since && i.date <= now.toISOString());
 const result = mergeItems(events, fresh, cities, now);
-const found = updateDates(dates, fresh, result.events, cities, now);
+const lines = updateLines(dates, result.events, curated, now);
+const store = { ...dates, statuses: lines.statuses, added: lines.added };
+// Match dates against the lines as they now stand, except that targets stay as written by hand for comparison.
+applyNews(cities, { ...store, updates: Object.fromEntries(Object.entries(store.updates).filter(([, u]) => u.status === 'open')) });
+const found = updateDates(store, fresh, result.events, cities, now);
 
 console.log(`Read ${items.length} headlines from ${feeds.length - failed.length}/${feeds.length} feeds. ${result.added} new entries.`);
 for (const e of result.confirmed) console.log(`CONFIRMED ${e.kind}: [${e.city}] ${e.title}`);
+for (const c of lines.changed) console.log(`LINE ${c}`);
 for (const c of found.changed) console.log(`DATE ${c}`);
 
 if (!dry) {

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { findTarget, readReport, updateDates } from '../scripts/dates.mjs';
-import { applyDates, segmentId } from '../site/timeline.js';
+import { applyNews, segmentId } from '../site/timeline.js';
 
 const seg = (name, status, target, also) => ({ name, status, target, also, km: 5 });
 const make = () => [
@@ -60,7 +60,7 @@ test('one publisher is not enough; two are, even on different days', () => {
   assert.equal(two.store.updates[id].target, 'January 2027');
   assert.equal(two.store.updates[id].was, 'December 2026');
   assert.deepEqual(updateDates(two.store, [A, B], [], make(), now).changed, []); // reading them again changes nothing
-  const shown = applyDates(make(), two.store.updates)[0].lines[1].segments[1];
+  const shown = applyNews(make(), two.store)[0].lines[1].segments[1];
   assert.equal(shown.target, 'January 2027');
 });
 
@@ -71,10 +71,10 @@ test('newer reports replace older ones', () => {
 });
 
 test('a hand edit wins over an earlier update', () => {
-  const { updates } = updateDates({}, [A, B], [], make(), now).store;
+  const { store } = updateDates({}, [A, B], [], make(), now);
   const edited = make();
   edited[0].lines[1].segments[1].target = 'May 2027';
-  assert.equal(applyDates(edited, updates)[0].lines[1].segments[1].target, 'May 2027');
+  assert.equal(applyNews(edited, store)[0].lines[1].segments[1].target, 'May 2027');
 });
 
 test('a confirmed opening marks exactly that section open', () => {

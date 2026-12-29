@@ -13,10 +13,15 @@ export function targetDate(text = '') {
 
 export const segmentId = (cityId, line, segment) => [cityId, line.name, segment.name].join('|');
 
-/** Lay dates learned from the news over the curated lines. A later hand edit of the target cancels the update. */
-export function applyDates(cities, updates = {}) {
+/**
+ * Lay what the news says over the curated lines: added lines, then statuses, then dates.
+ * Each change remembers what it replaced, so a later hand edit of the same fact cancels it.
+ */
+export function applyNews(cities, { added = [], statuses = {}, updates = {} } = {}) {
+  for (const x of added) cities.find((c) => c.id === x.city)?.lines.push(structuredClone(x.line));
   for (const c of cities) for (const l of c.lines) for (const s of l.segments) {
-    const u = updates[segmentId(c.id, l, s)];
+    const id = segmentId(c.id, l, s), st = statuses[id], u = updates[id];
+    if (st && s.status === st.was) { s.status = st.status; s.news = st; }
     if (!u || s.status === 'open' || (s.target ?? null) !== u.was) continue;
     s.news = u;
     if (u.status === 'open') Object.assign(s, { status: 'open', date: u.date });
