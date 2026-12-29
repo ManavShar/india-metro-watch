@@ -1,0 +1,11 @@
+{
+  "name": "india-metro-watch",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test",
+    "start": "npx --yes serve site"
+  }
+}
