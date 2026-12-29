@@ -1,6 +1,22 @@
 {
  "events": [
   {
+   "id": "2026-12-29-bhopal-progress-12tao",
+   "kind": "progress",
+   "city": "bhopal",
+   "date": "2026-12-29T07:01:24.000Z",
+   "title": "2-inch error: 10 Bhopal Metro pillars to be razed, contractor to bear Rs 14 crore cost",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "2-inch error: 10 Bhopal Metro pillars to be razed, contractor to bear Rs 14 crore cost",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaFY3X1c4RGVxaTVMMnhDQzVhaEc1OVRuWW80LUM1cjJCeC1sRXZEM2w0REd1TFpjOFowS2dnMTFlMThDR0xCM2ZudUJ1RmpLR1JHdF9MMUdLdDlFOVZXaFFSOWlFVk5oS2EzOXU3Yl90Ym41Tk9pZWpsLVd4bzE2dV8zRmdRVnJRdTQxTThNSnAxWlU2ZE1qQVB5RHhjMFluZm1FNWs2YkVjdGd0ZzdoejNMMnVTUXAwZmpLTTJrVTJlcEdKNlJMMnBkOEtMNVltWExUdmdyUdIB3AFBVV95cUxNV3hNMTNNdy1iWjZDTHhYSnhIZ2wwQVlzYXVKM0tJY2JoOVM0U3dPMXgtVXRad2kxSjBkdlkzSTVMX2RpSDFMS0xkTC1CZVRkT2J1emw2UGRGdWFVVHdDSVlWSmN5OUNfQnlmdkRYX0pPcm9DbnRmRVB4TWlIT2NBTjNGRk1jQUJHX3k3WGt3Q3h3dVJHeE9Ma1dCTDJtZldqaHFmWE9oSzU5OHZRUEdUcGtrX2ZsbERQSWc4TFkzTU5PNzhFTzNlVkVPdi1rU1h0VktkRi1iQlR1VGti?oc=5",
+     "name": "Moneycontrol.com"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
    "id": "2026-12-29-chennai-progress-sv7nbo",
    "kind": "progress",
    "city": "chennai",
@@ -28,6 +44,22 @@
      "title": "Trial run commences under Delhi Metro Project Phase IV",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYUJ5QUdyZnpRU1VFemI4dlQyYXQ2VU03V1hsNWdRR1hCWWVHM0JYSUtULWxBRHRlZGFaWGZGZTIyS3EtYnFkR053UF9QN3pJMlNpZ0RjYVREVVpsa2tJYlVTblVPVXZjdGNsOU5WanoyREhQc3ZxTWRpam90MnR3N05zNS1OUURsWk04aUJocEN1ZnBmNVJGYm5DNW1ldDFjSVRR?oc=5",
      "name": "Indian Infrastructure Magazine"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-pune-progress-fhbybm",
+   "kind": "progress",
+   "city": "pune",
+   "date": "2026-12-29T04:58:41.000Z",
+   "title": "Pune: PMRDA Approves Key Infrastructure Projects to Boost Metro Connectivity, Housing and Urban Development",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Pune: PMRDA Approves Key Infrastructure Projects to Boost Metro Connectivity, Housing and Urban Development",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUHlQYTc1YU9QX3A2NDh5UjRFSG9yUXRtSHNlUTN3Xy1LTld1YUpDWW9JZW9NbVQ2X1RnQkpZZU9GYktMSnQwRGFQS1BrekxjSW15WTBBYXJHYmRKV0E3MTg3V25Rb3A0U2N3R0VMa1lwWF9NNVpzZzZmaTdDdXhWUFM4dFJ5MU9WMEFCTndYT1p4V0I5R1BJV0E4ZzZuNkxpVHlPaDlpd09YMlZGckkxVm51ZktDX181YUxEWF9sdDktb1Focmp4aTlR?oc=5",
+     "name": "PUNE PULSE"
     }
    ],
    "confirmedAt": null
@@ -113,17 +145,40 @@
    "confirmedAt": null
   },
   {
+   "id": "2026-12-28-indore-opening-yey94y",
+   "kind": "opening",
+   "city": "indore",
+   "date": "2026-12-28T13:38:59.000Z",
+   "title": "Indore Metro Priority Corridor-2 inaugurated, network expands to 16 operational stations",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Indore Metro Priority Corridor-2 inaugurated, network expands to 16 operational stations",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU0xPT2JBTXFQaWs0NjdpYlZLR1NfOE5Pal84SzNSaDNuamVFRldkMGY2YWRsWTRGc09vQVhXUExLNTVrUm9sU08wWUdya0lKSVdLTnEybTJ0XzYtT2l0VnY2ZGRjTXZ0YzRLaE9MaU13M1hHOUtpSUUzMl9IQkQ2RHZtSXZoeUd6TjVVaHhsWmwwTWhURFZaVnJ4SnZRWWdKSjNvMVZoeUhMcWtjLWdEeVhybw?oc=5",
+     "name": "DD News"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
    "id": "2026-12-28-delhi-progress-1d53mpv",
    "kind": "progress",
    "city": "delhi",
    "date": "2026-12-28T13:31:32.000Z",
    "title": "Two tunnel boring machines, one breakthrough: Delhi Metro achieves rare feat at Mahipalpur",
-   "lineKeys": [],
+   "lineKeys": [
+    "gold"
+   ],
    "sources": [
     {
      "title": "Two tunnel boring machines, one breakthrough: Delhi Metro achieves rare feat at Mahipalpur",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNb25EWW4yaHJDQmhZYTBPVnNUVEpnM2wtcHpYMVlaamFKS3QxVWJSM29wSHNrZ3NOVXNZNUlmQldacExqWlJKZXlrb0pGdzJIdWRuRnBGZnR3M2w2VS03QTN2aUlVazhjRER5MFBXRnJZb1IxWHF1NnRKb2E3d0RFZ0ZBcFJ1N0FId0JmXzUtYkh1STZldWFJYkhUamhuLTZGZERKaWpTSVhkSS1pTUxDeFcxTzlkVHhfbzNOZlZDOGxMVDlhTm9ZbXZNQWI2SHdpVGNKd29TV2ZnektGb2c0TUM5MWhWMGJwcVHSAfABQVVfeXFMTTBlUnd0RDFHYnU0OVNCelhYTGVjdzU4WFo4elpiSEItQ1ROZHAtWENzRjFjUEdOREltNXhWSmR0Rl9MUUlyN2tycEZBcEtuVTVseDBLX2I1VENfMU9RNTQ4UzhjZUJlb3RpWk9YcmxRUU5uSmdDTFMxeVFXdzZfNnN6ODdfVFZkdjc5d3ZRWUNzNU9LUzZzLVVzMlVkTEIzTUVvSTdWOFdvRUxmNmlIaW9TcGg2NXRQV29mYUZEZDZPQWEyWUpTYlAzNlgtMVNZVHdrTXd1R0RjQjFIQVJ2aDVNYWh3RmNZWHZzQXJOZWVz?oc=5",
      "name": "The Financial Express"
+    },
+    {
+     "title": "Golden Line tunnel breakthrough advances Delhi Metro",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBodHFmU0w2eUlBa1VVSExoS0RuNlJITnJDODRFalV1QURhWVNTMnVVR24tODlXVW1PUG41ckJGMWtmYkIyY3NvWGhVeGxnc0UzbHk4Nk1GejZHdmEta3E4cjhkbkVZbFIxSDRRcDlUazF0OUpJWERJQ1hB?oc=5",
+     "name": "Urban Acres"
     }
    ],
    "confirmedAt": null
@@ -250,6 +305,11 @@
      "title": "Delhi Metro Magenta Line extension trials begin: Check the 6 new stations and route details",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVUNubm1EWC1KaEl4bkhvekhCZHZlOEtSWExZQnJlYXBlVWFIVzJULTE3c3ZkTnRKN3ZiRmJORHk5UHNlRVVyMDJnc1lEU2s5NHBEbzA0STVRYThSZEluYXVwbjF3M0hqQm5PbG96Q3FPcWl5OVZKbnBMNkIwdm5DWmo0SGFtSkU0TndEQVozdWY5dHdGT2lLSUluWF9rRm1ib3FYTkoxVXd2NzEydEVEcW5wbXVDM19RbUpocFQtMWVYektLejMwdldxVDFWR1FsNmRWdWF4dWo4cEtCU2xZ0gHkAUFVX3lxTE1VMmFRN21ObGtfSmlNNXdLQ1k4MkVpcnczbEtQUVA0aXJjd2J2dXNzUFRueTZpU3hjTzJxM1d0S3NxYTBXZU0zZjl6MG54dDA4WlhoelFWcDN0Z3oyRmpSVjJyWGh1TmV1TWx6SXpBeTZwUlJYTFRGTElCa2dFanprcy1VTGVoU0llbTZJWmNOclliWFdDelFFbzk1T2ZCVzFPbEVDcWFzSzNUcEdPMlB6dHl6ejBrMGlkVHVzUThWWjY0WWtObk9yQ2Q2NFg0VXluRVgwVmhLM0EzSTM4VlE5RXA5Yg?oc=5",
      "name": "Livemint"
+    },
+    {
+     "title": "Delhi Metro Begins Trials on Six-Km Magenta Line Extension",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MRThWUFFaVkNIRmRWT2NEdS1aYmRJNTJXTFoycnlsVlNpeTBGM1B5S0w1cTZPTVRLcFRvaW1IOWYtYTBncHFNNmtNUC0yQzE5ckFNQnpqcVB2VTd5QWRBLS1WRm0xREdnVTVaWUtLSmdzOG4zV0wyeVRR?oc=5",
+     "name": "Urban Acres"
     }
    ],
    "confirmedAt": null
@@ -401,6 +461,24 @@
    "confirmedAt": null
   },
   {
+   "id": "2026-12-26-mumbai-progress-c3or8i",
+   "kind": "progress",
+   "city": "mumbai",
+   "date": "2026-12-26T09:55:49.000Z",
+   "title": "Mumbai Metro Line 4 Nears Early-2027 Safety Clearance",
+   "lineKeys": [
+    "line 4"
+   ],
+   "sources": [
+    {
+     "title": "Mumbai Metro Line 4 Nears Early-2027 Safety Clearance",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFOHhHVUpTRjJwZnVOdUl3RXdNd3YtaTFjelBZNTljZ1BpanVXSkZINWhKcm9kb0d6dlV5SGltenhqckZoNjM0NWZ0cEZ4U0lZa2tiS0puTW1zSjlvNFRIZGtVMG5SblludVczUnZuSVVOZlJoRUhCZ293?oc=5",
+     "name": "Urban Acres"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
    "id": "2026-12-26-kolkata-progress-g143gu",
    "kind": "progress",
    "city": "kolkata",
@@ -417,6 +495,22 @@
    "confirmedAt": null
   },
   {
+   "id": "2026-12-26-chennai-opening-1s375he",
+   "kind": "opening",
+   "city": "chennai",
+   "date": "2026-12-26T09:22:06.000Z",
+   "title": "PM Modi and Tamil Nadu CM Vijay Travel Together on Newly Inaugurated Chennai Metro Corridor",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "PM Modi and Tamil Nadu CM Vijay Travel Together on Newly Inaugurated Chennai Metro Corridor",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16dVM0RE9MX0Vrb3d1QmlqdnRpLUhkelYtVmdLa0xIQ2lpN2I5dHJsR2t4aWxXcjJWOE9La00xVk83TGJ5TlJHZ0JTZ0JQNmUyaVIwcXZQRFNOUkJmUXB5Tm5VNnJHbDNSUEI1cGJVcE5hdmMxNURpNjdVRQ?oc=5",
+     "name": "LiveChennai"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
    "id": "2026-12-26-chennai-progress-is6nd9",
    "kind": "progress",
    "city": "chennai",
@@ -428,6 +522,11 @@
      "title": "Chennai Metro To Deploy Four Additional Tunnel Boring Machines Under Rs 140 Crore Agreement With L&T",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTERwdEpuWm1tS0xHUWhtbHJMS00xbk93Z1FrSWp5ZGJ3Wi1yakY1T01vVGpUVmVtQ3hidHkxX2hWT0NTOFFRUEUzOENhUEZIUmE1R29CZnMwdl9zYjNSbEtvNTJJa1hHbHBJUS1xQURHM0F0eFhXbl9qeEFxajNHSHNSYlFnXzd2eUJUSlRhVjhSQVptcHlGREVxNGozQzdjQkdwUWFQMWhGM3djR01zT3E5NC1yRF93TEw3WEpMeWs0Z1FkUkJaMzlzbDZjX1ZFUEhoX9IB5AFBVV95cUxOeUprRC12bVBTNnV0X2NvTWZyekZiR1k1NjUxS3I3cV8zaUdKbWdyXy0tWXQ2emVLQjFnUVlFZjBPVjdlTWd1X1F4WkM0dFdCSFFCTmZscURjbndiMUllSzJ0aER6TGxGQVAzbEsxWlFybjJJTVhHTHB2Z0hibkhLZ2pMUnRwWlhQOWdZRVQ2SzdjRWRWaWZpTnYzNERfdHJTMjdnTFczV3ppWHVEODRQMWRyMFVVSElZSi1CLW5Nb09jRjZJek1tNzZMS3VfeWViOFdXSXhjQ1BYX0t6Ny1CWmdUejg?oc=5",
      "name": "Swarajya"
+    },
+    {
+     "title": "Chennai Metro Phase 2: Four More Tunnel Boring Machines to Be Deployed at a Cost of Rs. 140 Crore",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jSGlTamtDclhmSkdILUc3NDdmUDBqYWkwUVJwWklYU3JpTm9GMlEtUHdadGlUallpdDhVMERfZEtUVHZEQWh6Z1U1cVZCRXZYc2EyM1F3ZWtMeUpQMlpxaWNPRkR6UQ?oc=5",
+     "name": "LiveChennai"
     }
    ],
    "confirmedAt": null
