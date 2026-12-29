@@ -28,15 +28,16 @@ const feeds = [
     .map((group) => google(group.map((c) => `"${c.name} metro"`).join(' OR '))),
 ];
 
+const giveUpAt = Date.now() + 150e3; // a slow news source must not hold up the run
 const items = [];
 const failed = [];
 async function read(url, attempt = 1) {
   try {
-    const res = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; metro-news-reader/1.0)' }, signal: AbortSignal.timeout(20000) });
+    const res = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; metro-news-reader/1.0)' }, signal: AbortSignal.timeout(12000) });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     items.push(...parseRss(await res.text(), url.includes('themetrorailguy') ? 'The Metro Rail Guy' : ''));
   } catch (err) {
-    if (attempt < 3) {
+    if (attempt < 3 && Date.now() < giveUpAt) {
       await new Promise((r) => setTimeout(r, attempt * 5000));
       return read(url, attempt + 1);
     }
@@ -45,7 +46,11 @@ async function read(url, attempt = 1) {
   }
 }
 const queue = [...feeds];
-await Promise.all(Array.from({ length: 3 }, async () => { while (queue.length) await read(queue.shift()); }));
+await Promise.all(Array.from({ length: 3 }, async () => { while (queue.length) {
+    const url = queue.shift();
+    if (Date.now() < giveUpAt) await read(url);
+    else failed.push(url);
+  } }));
 
 // Fail loudly: GitHub emails the owner when a scheduled run fails.
 if (failed.length > feeds.length / 2) {
