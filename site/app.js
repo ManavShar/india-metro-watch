@@ -1,3 +1,5 @@
+import { upcoming } from './timeline.js';
+
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const link = (u) => (/^https?:\/\//.test(u) ? esc(u) : '#');
@@ -37,6 +39,31 @@ const lineRow = (l) => `<details class="line"><summary><div><h3>${esc(l.name)}</
   l.segments.map((s) => `<tr><td>${esc(s.name)}</td><td>${STATUS[s.status]}</td><td>${s.date ? when(esc(s.date)) : s.target ? 'Target: ' + esc(s.target) : 'No date set'}</td><td class="num">${s.km ? km(s.km) : '–'}</td></tr>`).join('')
 }</tbody></table>${l.note ? `<p>${esc(l.note)}</p>` : ''}<p class="soft"><a href="${link(l.source)}" target="_blank" rel="noopener">Source</a></p></div></details>`;
 
+const color = (l) => (/^#[\da-f]{6}$/i.test(l.color) ? l.color : 'var(--ink)');
+
+function timeline(c, title) {
+  const { rows, undated } = upcoming(c.lines);
+  if (!rows.length && !undated.length) return '';
+  const now = new Date(), lastYear = Math.max(now.getFullYear() + 1, ...rows.map((r) => r.date.getFullYear()));
+  const span = new Date(lastYear + 1, 0, 1) - now;
+  const at = (d) => Math.min(100, Math.max(0, ((d - now) / span) * 100));
+  const step = Math.ceil((lastYear - now.getFullYear()) / 6);
+  let years = '', grid = '';
+  for (let y = now.getFullYear() + 1; y <= lastYear; y += step) {
+    const left = at(new Date(y, 0, 1));
+    years += `<span style="left:${left}%">${y}</span>`;
+    grid += `<i style="left:${left}%"></i>`;
+  }
+  const row = (r) => {
+    const end = at(r.date), late = r.date < now, text = (late ? 'Was due ' : '') + r.target;
+    return `<li><div><h3>${esc(r.line.name)}</h3><small>${r.sections.map(esc).join('; ')}${r.status === 'approved' ? '. Approved, not yet being built' : ''}</small></div>
+<div class="track" style="--c:${color(r.line)}">${grid}<div class="bar ${r.status}" style="width:${end}%"></div><b class="${end >= 42 ? 'in' : ''}" style="${end >= 42 ? `right:${100 - end}%` : `left:${end}%`}">${esc(text[0].toUpperCase() + text.slice(1))}</b></div></li>`;
+  };
+  return `<section class="band next"><div class="head"><h2>${title}</h2><span class="soft">Reported targets, which often slip</span></div>${
+    rows.length ? `<div class="years"><span></span><div>${years}</div></div><ul>${rows.map(row).join('')}</ul>` : ''}${
+    undated.length ? `<p class="soft"><b>No date announced:</b> ${undated.map((u) => `${esc(u.line.name)}, ${esc(u.section.name)}`).join('; ')}.</p>` : ''}</section>`;
+}
+
 const key = `<div class="key">${Object.entries(STATUS).map(([k, v]) => `<span><i class="${k}"></i>${v}</span>`).join('')}</div>`;
 
 const eventRow = (e) => {
@@ -59,7 +86,8 @@ function home() {
   return `<section class="hero band"><p>${fresh ? `${fresh} new since your last visit. ` : ''}Latest ${KIND[latest.kind].toLowerCase()}, ${day(latest.date)}</p>
 <div class="lead"><h1><a href="${link(latest.sources[0].url)}" target="_blank" rel="noopener">${esc(latest.title)}</a></h1>${local ? `<div><p>In Mumbai: ${KIND[local.kind].toLowerCase()}, ${day(local.date)}</p><h2><a href="${link(local.sources[0].url)}" target="_blank" rel="noopener">${esc(local.title)}</a></h2></div>` : ''}</div>
 <div class="facts"><div><b>${big(sum(all, 'open'))} km</b>open in India</div><div><b>${big(sum(all, 'building'))} km</b>under construction</div><div><b>${top.filter((e) => e.kind === 'opening' && Date.now() - new Date(e.date) < 365 * 864e5).length}</b>openings in the last 12 months</div></div></section>
-<section class="band"><div class="head"><h2>Mumbai, line by line</h2>${key}</div>${m.lines.map(lineRow).join('')}</section>
+${timeline(m, 'What opens next in Mumbai')}
+<section class="band after"><div class="head"><h2>Mumbai, line by line</h2>${key}</div>${m.lines.map(lineRow).join('')}</section>
 <section class="band" style="padding-top:0"><div class="head"><h2>Latest new projects and openings</h2></div>${eventList(top.slice(0, 8), '')}<a class="more" href="#/updates">See all updates</a></section>`;
 }
 
@@ -69,7 +97,8 @@ function cityPage(id) {
   const s = segsOf(c), mine = events.filter((e) => e.city === id);
   return `<section class="hero band"><h1>${esc(c.name)}</h1><p>${esc(c.state)}${c.note ? '. ' + esc(c.note) : ''}</p>
 <div class="facts">${Object.keys(STATUS).map((k) => [sum(s, k), STATUS[k].toLowerCase()]).filter(([n]) => n).map(([n, t]) => `<div><b>${km(n)} km</b>${t}</div>`).join('')}</div></section>
-<section class="band"><div class="head"><h2>Lines</h2>${key}</div>${c.lines.map(lineRow).join('') || '<p class="soft">No line details yet.</p>'}</section>
+${timeline(c, 'What opens next')}
+<section class="band after"><div class="head"><h2>Lines</h2>${key}</div>${c.lines.map(lineRow).join('') || '<p class="soft">No line details yet.</p>'}</section>
 <section class="band" style="padding-top:0"><div class="head"><h2>Updates</h2></div>${eventList(mine.slice(0, 40), 'No updates recorded yet.')}</section>`;
 }
 
