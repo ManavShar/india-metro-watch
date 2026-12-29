@@ -113,6 +113,22 @@
    "confirmedAt": null
   },
   {
+   "id": "2026-12-28-mumbai-progress-1sa32ft",
+   "kind": "progress",
+   "city": "mumbai",
+   "date": "2026-12-28T21:02:20.000Z",
+   "title": "Cidco extends deadline of Navi Mumbai Metro Phase-I",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Cidco extends deadline of Navi Mumbai Metro Phase-I",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdEdyN0ZWYmF2b3M1dEw2NVBCUm5LX3NNOXBNWlk1QU8wV0dQa202b01RdElNUmJNalZYaEU2aFJveE9MeW45MmxOU0JFNkpYdjMwZTh0TXh4eG5USVRtOEh2Wm5UaWlDWE92Qkp5YW9RTjZmalVQNXp0VTE3UE9BN0tSQnFHWjFkRnlqY0JCVnF4WW8?oc=5",
+     "name": "Projects Today"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
    "id": "2026-12-28-pune-progress-1u95vzb",
    "kind": "progress",
    "city": "pune",
