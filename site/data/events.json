@@ -1,6 +1,300 @@
 {
  "events": [
   {
+   "id": "2026-12-30-bengaluru-progress-1brecsi",
+   "kind": "progress",
+   "city": "bengaluru",
+   "date": "2026-12-30T08:48:45.000Z",
+   "title": "New Year celebrations: Bengaluru Metro services extended until 2.45 am; BMTC buses till 2 am",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "New Year celebrations: Bengaluru Metro services extended until 2.45 am; BMTC buses till 2 am",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWFNTUzcxUnEtdERPSjkxWVdKa2VhZ2w5aVhFYjBpQXpJTElLMHd2RnN4czhKMjVQcDhDWVUxYkFvbzF1VU1CNzR3MmtvN0VjZGtvU2JyYzBVR0hrSlNxRVlYSFlOQ1M1a2xWSXUzSFY1Y0FmdVZ4Ty1vVjllckJFOFEyWFQtQl9tTk01NzdGSGdWZWtVT2s5XzRNWEU3clp0eFo0N2NHUVgxeTh4Mmdjb3B0Tmw3UnFyaWtPZFZWQmVfVEdTMFpidXRONlBMaVlvQVE?oc=5",
+     "name": "Udayavani"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-hyderabad-progress-1fcb2dv",
+   "kind": "progress",
+   "city": "hyderabad",
+   "date": "2026-12-30T08:38:14.000Z",
+   "title": "Hyderabad Metro Extends Services For New Year",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Hyderabad Metro Extends Services For New Year",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXFfMVY0SFdxdlU5NzY2QV9pME80YklvS1RaVWpvczNtUGV2VDl4ajY0NUplUnRhcW1yemdhT1RSa2M4RlItWjB1bUVxQk5rcmtiM2w3aHBUa0lVRUl5NXZuTEFDVUtMaWVmelJUbEVVbHpxbjlaSmdrbGxGYnIyRXJYbTVDbHBPM0xuN2NLc3R4U19iTi1zeA?oc=5",
+     "name": "Gulte"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-bengaluru-progress-rl5tt8",
+   "kind": "progress",
+   "city": "bengaluru",
+   "date": "2026-12-30T07:02:30.000Z",
+   "title": "New Year’s eve in Bengaluru: Traffic restrictions, extended metro timings, and security plan revealed",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "New Year’s eve in Bengaluru: Traffic restrictions, extended metro timings, and security plan revealed",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQS1Ua0ktUXlQX3dLeWFmM2J2NVNWTXRuNzB3cGgxV0U2YmpCNVFxdkpVUnNWejlsQmhGRktGdUxUdG1uSm5BOWx3LTFvNTc4SmdlNm9YQUROYXprSDlaVmlXQ2NxdGlCYnA0MEQyUEpzMXNkcTVkV3cxaHBWYmZ0UWVnN1ZIU0V2LVJqMndWWGJ2TUJRdUV4SExhSjJ1cGZfa0xhSExtSWRtM3NRMGdfcHJQaENHbFNTUjItaldydWtwYXhrMFQ5Ti1fSWtWYV9P0gHWAUFVX3lxTFByQzNRZ1BSQTFqSzlldXk0MEtoVjBrR3c3dlY4SzRMOEUtaXVPcVpiU1FLUDB4YWRpMDRVaHJBU2lpYzBrN2RXZDE4WGZoTF9FS1o4NUllVE1BX25sbVpSa2ZoVjdiaTdnVVNkT282N0liQjA2M1B6TU45Y1U2Rk1JaE5CMi1QYjZlV3BFaDA1U2U4Yk5FR05DazNWY1VWeHA0SXF0eHEtdmVndHJaVkJ6V25GRG1ld2NSdktHSUtONkZlbjExT1ZfeHlZcWUtSVpBQXlGNHc?oc=5",
+     "name": "Mathrubhumi English"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-bengaluru-progress-1e8wsi2",
+   "kind": "progress",
+   "city": "bengaluru",
+   "date": "2026-12-30T06:59:02.000Z",
+   "title": "Bengaluru Metro extends New Year’s Eve services: Check last-train timings and route changes here",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Bengaluru Metro extends New Year’s Eve services: Check last-train timings and route changes here",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQWdldlJtTEtNaEJmRW5xTWFUVUQxN1lZSV9CQVlNT0UwaUs4cFV5UDF2NmowN0J4NlEtMlE2ZGJyWlNkT0NDem1tTUI3NGYwbE5XZmU4X2lSbkZXbDZJQzAxWXZnbDdfdjliMFB1MWd4ZVlpcm1rM3JBYlNaLTVvVUNBQ1R5NU8wR3A1d3l4TTJkRzVDVVR2M3oyQm1pMDR0OGMteEIweFAydzYyQm8xUkstVVRqVlQ0Skp3RC1hUmVTa0FKMF9nSnU1Qzd3b0pGOTVfUVJMUkE1N1Q5emUyQ3RhSFdNZ0dsdTRfVnFXdWl5d9IB-AFBVV95cUxOU0stX1ctS0U0U1J1anZZYzljSHJtNXpPYjNvWmRIeUlRQ1RQTURSOVZsYW1uOE93V19WSkY4a2ZkcWRFdURONWlqVWYzUmxCR2NrNWNibVl5RnMwODNyQlJUOVNrZ1d3TEJyUHRlUTkwTjBMemxUUEQzZFlkTGFmMGhXUkpCWGtseThHeVZ1czVfZ0FYVkMwYUZ1THNhc1RTLUlldDdESF9MTHlGM0pQQzNlWWVCaGgwcGJBa3ZwMV9oaDQ0bDQ0cDBIbXhnY2UwMlFJMUNIY3pWX0VRdnZuTjNZbU9OanV0STM4RGRmVlBrb0txMjA0ZA?oc=5",
+     "name": "The Financial Express"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-gurugram-progress-ojjx2",
+   "kind": "progress",
+   "city": "gurugram",
+   "date": "2026-12-30T06:03:16.000Z",
+   "title": "Utility Delays Slow Gurugram Metro Phase 1 Work",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Utility Delays Slow Gurugram Metro Phase 1 Work",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNDk2WmNHRWFobFRiZ3hmeDJITlpfbFk2M3VSYlFOYkhuU1JVc2pYd1MxX21LQlBvXy1pWjNhOEl5WVhZMWpRN0J0cGhoWG04WndackhtRnpsbjNReXd2MG92Qkt4OWZ3YURYZElsTHV6bVJyMmRVNGd2dnBsV3ludUp1eUU1ZC0zZGlOam9UN1pwSHN4akdsMTgydTJxQ0x6MG9kNzg5WXBjZW5YcmMxVmcyZTJ5YlhHTTV1dEduYTM1R01icGFYWFl5U0lQOHNDdWc?oc=5",
+     "name": "Construction World"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-chennai-progress-1caqzcp",
+   "kind": "progress",
+   "city": "chennai",
+   "date": "2026-12-30T04:30:38.000Z",
+   "title": "Chennai Metro Opens Centralised Lost and Found Facility at Central Metro Station; Check How to Recover Lost Items",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Chennai Metro Opens Centralised Lost and Found Facility at Central Metro Station; Check How to Recover Lost Items",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NNHRFSjFhQ2NWblJhMWMwYXhxeDBtTFgwN0tIdmdKRm94bXJnWXluNHNNUTFFNVl1QWF2N1liRWMtZjZ2WThXMDVKNHluYk1uWXFTUmtrOF9YWExpaUJweko5MmxmZw?oc=5",
+     "name": "LiveChennai"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-bengaluru-progress-qg0pik",
+   "kind": "progress",
+   "city": "bengaluru",
+   "date": "2026-12-30T00:33:48.000Z",
+   "title": "Bengaluru Metro services extended for New Year travel",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Bengaluru Metro services extended for New Year travel",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pTG1WdEpFT0JnSW9FMjZsWFM0QWk1R004TEc5d3prNTBfUkIweUVCZktVbUJMbkJ3Q05xRnk4anVFQTNFc1NkQ21CejdkVDVYWjVnWWhrQlg0d3diSndEWWthYkpBVjFkaTU3ZWZNSlRWaE9EeXRZaEp3?oc=5",
+     "name": "Urban Acres"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-bhopal-progress-14wp6do",
+   "kind": "progress",
+   "city": "bhopal",
+   "date": "2026-12-30T00:25:00.000Z",
+   "title": "Their mess at your expense: Flawed pillars delay Bhopal Metro promise",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Their mess at your expense: Flawed pillars delay Bhopal Metro promise",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2hqOGVwbVhtbHJmZ1pUMk9jcDE5czlfNTMtR0gza29RLXByMjlRY0F3NzFraktJR0phV0FWUkItSDF3cXE0dWtIVGRyWGwxVVlqY1g4SzRfaHcxaEhub25CS0QwZFhoMTZwYWM3NEpPTWh1LTZqaEVUV1BSUEx4VzRmREtiaFl4X3JmUjdlakFoZTF6Y1p2NGp3aFZuYVlhUEJfT21TaEZDT2ZJcTMycGVxaFRFVTNtVlJVZGhxZUlyMFkxczBvUi1OU2RNLWlZLTBwT0hNVmpQZ9IB3wFBVV95cUxORDFSUjA0Z1VzT3JvT3IzRmdrMnhLSnNXbnV4RHl1REEzeW5QbGtJc2pJNTNXQklaNmo0NnM2VkdBNzhHenRndGRLSGprT1J3QjVYY1NRQ0thRTdYMXlRMDMzN3VlTkFfWjJqM0k4Njg1WUR6WjRNd01qN1RCQzBHR0tuVmo5eUdFbGdFdVEydy11Nlg3M2RLc2lGckVXd2JRRkhzM2FjbktUVkpDWml4NUljUktzSEZvMzVkemxrc0oyU180LTRwNGFvMHNRUUdUbHYwMGthVy1aaTlEN0FB?oc=5",
+     "name": "The Times of India"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-bengaluru-progress-1sksdsg",
+   "kind": "progress",
+   "city": "bengaluru",
+   "date": "2026-12-29T20:58:52.000Z",
+   "title": "Namma Metro service extension for New Year in Bengaluru",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Namma Metro service extension for New Year in Bengaluru",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIVzZ5S1RUZVJKTmlEcVNIZ1IyVnpCdmhXWUZBdFFSTkhGVzA2TXdpX3ZLdTJDN0NKMC1KUjZ2SE9pN0RtSEhUaWdqOWdTODUzSnl2Z3c2T0w4MVNDdnhDaWR3cjFaYTBHQkFlOEpXQ0ZXZm14NEFRcg?oc=5",
+     "name": "Urban Acres"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-chennai-progress-1baq7ac",
+   "kind": "progress",
+   "city": "chennai",
+   "date": "2026-12-29T14:52:44.000Z",
+   "title": "DMK MP Wilson questions fate of proposed Chennai Metro Rail extension to Parandur",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "DMK MP Wilson questions fate of proposed Chennai Metro Rail extension to Parandur",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdEpPYTBnakVjdXI4RnlMTWNaclN2enMyZkJLdnkwT2s4ZFl5TjktUzJDc3BCVU9tZWFCbC1TejZpRVc2b2tBWFgySTJXTjJQbTFKa0tBVWM1S1g3LXB4Skl4TUctNzd5Wmg2cEZEUTA4MGVLdFF6NWQ1ZnFQbEhvajVQV1l0Rm1rVTctb0Z1Wm9SOWRGeFJWR0NfLU5sZk1wZnpLVGc4NGh5emVIbzJJaDBqRVpNZlZ4dHfSAccBQVVfeXFMTUhhYmtpY2xkcEVYQmk0Y3VIREIzVm1oVmc1TmZXODZCRndLNVpMMWk3bmlORGhESlVBOEdXcG1FNHdydFBFSmhubVpUeFpULXl6UGZpNDNLczJhbng2Vjh5YUdIUTNWaDMzdHd2VUdzbEJRanIyM20xc2NQeTFNcEV5MmFobHNjWHpXcDJ2Vk5Fb0pPV0dYLWpXX2RDRnNMeTNFUnZsNTB0NnJNU3k1Si14T0dsbG5Zb3hyZlluWEVBY2puQmtuMA?oc=5",
+     "name": "DT Next"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-bhopal-progress-kgs9t5",
+   "kind": "progress",
+   "city": "bhopal",
+   "date": "2026-12-29T14:04:00.000Z",
+   "title": "Madhya Pradesh: 10 Bhopal Metro pillars to be rebuilt due to alignment errors at cost of Rs 14 crore",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Madhya Pradesh: 10 Bhopal Metro pillars to be rebuilt due to alignment errors at cost of Rs 14 crore",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYl9LZkxnNVFmWDVRUk9XSlVhdXo5blRVY20xTWhkMi1UTFlVRHB3TDFPWDg2TlUzSnJXM0V5ZXlNS1NveVJObk1uLUFQa2Nfam5WcWVPcVhLanFBSGhiWTBYa2ZsUHg2S2NiNnIwaW9hRlUxSmNOX3gwbk1mckw0VW1tLUxJYnFaOC05Ty1nRmZOQm9GQkhrc2g3cC1SZG50UGI2V0dZTm5RblgwZFVyaHRtQVhSZUJPQWxxNERENXNvWnhIQm1ZWNIBzgFBVV95cUxNTnVSbjNpT1FfZlRKSDBSZC1IUVVYdnUxcnloX1QtYTN1WlF1bWJ5eGlFRnJmQlY5S08xM2RhdHBQVlhQVG5leElFV1ZuMU5PVTRLLTB6R0ltMzduM2JiWXlwMGgyZnk1X21FSmVjZS1fRkxqVEdFdXEwQjFhZGQ3cnN5QnRTZTk2RFBGNlRoQzhzcTU1TGw5TFBMb0M3TklMUnJJNWtrUnBKYW1saTh5VjBYaGtWZEg0b09acklaUU1zUVk3U21Nc1RUVFdzdw?oc=5",
+     "name": "Scroll.in"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-bengaluru-progress-7aygty",
+   "kind": "progress",
+   "city": "bengaluru",
+   "date": "2026-12-29T12:17:49.000Z",
+   "title": "New Year Celebrations | Bangalore Metro To Extend Services On December 31",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "New Year Celebrations | Bangalore Metro To Extend Services On December 31",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVRjMEprdjB3aklfYVkxWjFEMTJEcU5vVjZMTF81YVF6TTRTSENCdWhRekRtNmtIZnN5ZTVfQWE4TW9yY3VQc2dyMDlOVTdCRS1lRmY5bl9GWHFONXZzU0ZueWR0TDZaci11M296dkJ3VFJnQ3EwQm1pbVVoTHQ1UXZpcHZ0eFlCNW93U2xaWjhsZzQwX3p6RzZwajRFZVZpdUdISXJvMlFLeDdLTTdsNFFnemRnZ3kyQlFabWtB0gHDAUFVX3lxTE5KUml3cmVVUW1jQnpIMC1VZ3A0b2NTR1RZeDF3UW9aSkhSeEpJZ1ozWnFBdV82TElwckdfVVMzR0c4eTZQYXU4bXh3MGJPMWtiQUxFa24tMmxOSG5VbzBuZ01SRG40azRKdm1BZHVieEpOTlZlWExFTW9RVEFwelBJaFp2dE95cFh2RFpLZkFQdXFBdTN6SVdyd2FTS002UXgxRVpVUXphQldVbHcyYjQzbm9nMTl5cTVfMlF0aV9TUUtYVQ?oc=5",
+     "name": "ETV Bharat"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-bengaluru-progress-17kcyrp",
+   "kind": "progress",
+   "city": "bengaluru",
+   "date": "2026-12-29T11:08:11.000Z",
+   "title": "BMRCL extends metro service timings in Bengaluru on New Year night",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "BMRCL extends metro service timings in Bengaluru on New Year night",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNODc5M01zMlA2RGY5V09TaFVEdmNydnFpSUhFNDljSVd2a3dWR2ZsTHg2RzRRUklnNUhmVWxfRlhFUVBNc0t4cFVSMGoxOW13d2xiTVY0R2NXNk9QQkN1QUZCZlFyTThleTNoUHVCM0pQX3hKckZfMXpaZ2ViaWw1QnR4Vk9hU050Y3ZldjhCRFdFaHNoUHMzemY2d2N1STFRVV8wUnVfWXJFOG4xd1VYd0JmOVNTSEdHMmVLLTd2eHJqcW4wMkI3Nw?oc=5",
+     "name": "Deccan Herald"
+    },
+    {
+     "title": "Bengaluru Metro Services Extended on New Year Night",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fMjJtU00xTDJlUC1YSEJOdnpjbW9RckpzYllXTGdMblU5QkV4emZIaHlicm5La19ldmZUTFNONzlsRnZPbzBBVUIzaHhRQXJxMnJNQWhwSGNmaks3REpLN2lRNHo4Zzl4Z2xrT1NTQnB4NTBldndodXhR?oc=5",
+     "name": "Urban Acres"
+    },
+    {
+     "title": "Bengaluru New Year celebrations: Metro extends services, to close M.G. Road station",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSHA3MVI3cm1zWmRGWEhyUk5VQzRaS1Qxd0RNRlduRlhURl9fWDZ4TmZFM2F1WFZiREJ0OFpLRTE2anlIMW5yS1BSUWoySnJkcDhCTU1TOF9sdkxRUGFsakRFd2VYOGxIR2tVRGM1aEhnckNTVFhuOEN0eW5TN1E2N2hOamVJbktTS045c2FmTndNeUVtU1hFbktEcE1pa1oyVlRnbVExb2Q5Rk5YWnhGWjFoRF8tNXBCY09HM3ViaS1ySGplRmhDdDVYRXNNVkVVU19fVGxOcUppd09DbFljN052TERjSzhKalhfTHV4U3U0NFpfNnd2NEl6RDbSAYMCQVVfeXFMTm1Ham1WbEh1dW9faVlnSUJXWWg2MWhLU2hha1BxWUliMGlXVnZkOWVPQXFpQWtSYkswZFBfRFpJTjhOZ2RtUVRKdzhFUFhXVlFhOHdHeUpXR1EybVRkZnJRaTdTSV9nX1R2Nks4TVhEWEZKaXBLYWFrYUUyeU5WY0dwd3dab0NrOWpKWG9UQ2dDbms2YXVlN3hvbkdKXzV4U2lfTkh2a1ZDTzBTNDJYVmt1Qm5OYlJiTHRuVEJhWmhzanpjaVBYZUxlbzdYb2NqelVFbEowejhvTmRSdHBsR0VtNW1NWjJVbGJ2SG05LWtUOEtXSndUZmhfNXFpSzJHZ2F3bw?oc=5",
+     "name": "The Hindu"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-chennai-progress-qywkq0",
+   "kind": "progress",
+   "city": "chennai",
+   "date": "2026-12-29T10:33:51.000Z",
+   "title": "Chennai Metro Phase 2: Corridor 4 Leads Construction Progress",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Chennai Metro Phase 2: Corridor 4 Leads Construction Progress",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CQ1FQckZfVTdSVkd4ODEyS0h5UnhjdThLek1YYUFHbW81WklhcFJyTkp1Z1BoTy1CMjNhQkY2RWR5c0VTeEw5b2U5MGtnR1hZM2JBdmMxRjNsc3plX3lFeWFqYnU1T0hrSEFWWUk5MDhvOVZkVmM2Rjdn?oc=5",
+     "name": "Urban Acres"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-pune-progress-mt3xag",
+   "kind": "progress",
+   "city": "pune",
+   "date": "2026-12-29T09:29:23.000Z",
+   "title": "Pune Metro Line 3 Extends New Year’s Eve Service to 2:40 AM",
+   "lineKeys": [
+    "line 3"
+   ],
+   "sources": [
+    {
+     "title": "Pune Metro Line 3 Extends New Year’s Eve Service to 2:40 AM",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mNTlRaDFyTml1bjMzU1lsZlVwWDc2Y3VoRmJ2RURzNWdPMHFzaHVsSmIwVld6cVY5REh3cmFOS0tfUnZzUW9TMEtKWXRreDgwdzJBQVgySW5Ccm80WjhYbWRsaldTdG9CeFZQQ3VRWlJ0Y25DMGU1RF9n?oc=5",
+     "name": "Urban Acres"
+    },
+    {
+     "title": "Pune Metro Line 3 will extend New Year’s Eve service, with trains running until 2:40 AM",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbG5LVHR2c1owRFVYOHVGMXVseUM5cmZLWDRmR0ZibmNyeENuLXB1b0ZkWXpYSWF2SFN0bzZxOGg2R2J1SDZFd2tFeHhuVzJiQTRmZ2FHVnZGdE5ScVhZdmJvbkxiOFBKUjNTWUZhWGtGR052Mm0yYmpwakktMjlFVDJxLTQ3alcwRnE0NFVlbVZrSXRfQ1hXQlpCeEVCUQ?oc=5",
+     "name": "NYOOOZ"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-chennai-progress-j30l7w",
+   "kind": "progress",
+   "city": "chennai",
+   "date": "2026-12-29T09:27:00.000Z",
+   "title": "Chennai Metro Phase II sees Corridor 4 lead construction progress at 74.19%, followed by Corridor 5 at 59",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Chennai Metro Phase II sees Corridor 4 lead construction progress at 74.19%, followed by Corridor 5 at 59",
+     "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNY1V4WTIyNTQ4aWNYdkZkT2t5NUhxbHVhSHdwZlg2Wi13SkZwZk5KdlktNmVaTTJmZl9Pcmh3Q25faGh1Qnp5RUUzLWJMd0tTdDd6eXhNdENDZlEzU0hjaW42QjNHcHA3aWhqaWNoWXNjbTVTT0w4c3pIVzVuTmUxa3hqeWhOT3BVTVhBX3BEQnZmMFRtSUZ0OVlMclJ3ZlNNdENGV2R0QWdEbXJPbFhGTmNKdGw2elVmRUFNMkM2NGlEbWNhbEsybEcxNThHMmh5c1R3Wi0tYmF3bzBYVTVUVWF1SkhSa1hDUVIxM1A5U1BtaWNqUGFpYndfTjJQZS14VUpSVGdWcDhWTUNLV1JWUlBDTjF1Q2IzMGU1c1hnNlFZUS1qRmVfeGNJd0M4aU1FNGZrdHo1MHljQjFMWDkyNXVlN3dLNVFPZklSR3J4VEpyQVl3R2stU2daSkVITkpwWWM1cDZ5TGJXZGVCaS1EZ3JHRzc3TU9Ea1ZkT3ctMWMxSVFQN25kVHU2LU83WC1IUy1wMXVDY3hqRzBvVFhkMVAxai01eUtGdTc1MktMUjZKV2ZEaUJGaXlGRHp1RDNfaHfSAccDQVVfeXFMTV9VT2U1Q1A2N0ZGVk5kUHdkZlBkOGxiVHZaMm1xT1A2SGtKb0VwV1o0VVZlb1ZydGJURW1QUzRaZzFxN1JaU0t0OExkTHc1QnNNOW9RTy1TOE5RWTFfdWhVTlBJcm9XWksycWk3R01DWDUyTWlDSDJ0OHdqYUNiRnFlVzRXV0oxTDltNXM0TGwySHlFMWh5eU5JUFhFeUJRXzJGUFQ3dmt5bldDQUNzZFctZUpIUkhaTWlUbHRGR2dfSHFOYm9JTUZRT0xvVUdoWTlrcUh2TVNCRmpUOFBNeUFWRW5MZ2FLd3hXRDRQd0dqVzFOVXcwa1VkVUJsN1RkSUV2dE1vV3pQVnlpNE1HM2tOajFLd2l2YkFMZkR2YjVFbTM5OFNVamh5T0djR2JLMkpyOGpIaWNzZjVWaGNvQWhteHZZdmVfaGdmdDNSTm9wLWhGZ0EwSlk2NzgzOWR1blhVUXNHS3F2UEdwWEUzUk5rRmtNTW15TVV0T21mMy14X1ZxaUhxc1RNTTV5ZXptYUx6SndpMFVBLThtdlJwUWQ1WlNZTG1oc0JQMzc0clZJSlhnQjNZSTRiWDR1ODg2RDlfRGJidFU?oc=5",
+     "name": "The Times of India"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-delhi-progress-bt3qey",
+   "kind": "progress",
+   "city": "delhi",
+   "date": "2026-12-29T09:18:16.000Z",
+   "title": "Delhi Metro commuter uses ChatGPT Astra to reconstruct torn QR ticket, says gates opened",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Delhi Metro commuter uses ChatGPT Astra to reconstruct torn QR ticket, says gates opened",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaEstTzFZR1NXWG1VU25FYzZsQ0FOLVJxZlJZYUg3UWN2T1dSeXVvRGFPM3l0U2ZyMl9xVk56b1VnVXlPLUhfb2NmRk0yVTQyUUFvUUZkMzF0SXdSd3JsS2lmQlVzM2JicHFvVnRFbWNQUlExMkcxRDN2VXY4SW5MNjh0UlhCQXlNUWRyRmRkWERQLTFLcENZdXhQY3F2d1hhWUtSejhBWVVBdGdiQmtiamxUUG1FckktTUlsTXpqSHc5eThhUXRXeTBScU5qNThJSFR1VXlLaERZUdIB3wFBVV95cUxPRW10NnVYdzM5SzBPU2ZpZjk1S01Ta2pPNVlESmdpOElCcjFEbVdCaHVwWXVqdlpncXl4R3NvY0t5NGdPakozRnN0cy1QbXBFdzYwTk4tMVdQeGVlVmh2WGp1Rmh6VXd2Z21jTzZKUmVBSkNYWDRrbUFfWDdXTEJpNUhOcnFpR0xaXzNIWktsWEV4dV9VNW5tcFk0VUhYbGdqY0lDM0xTbzNYd01lLW5mam1ldjJrQk51MnNJWHdNbWNvYWxRTnBWTTJJTm81V1g3QnFvZlJpeXdTUERZenZJ?oc=5",
+     "name": "Moneycontrol.com"
+    },
+    {
+     "title": "Man Says He Used ChatGPT Astra To Reconstruct Torn Delhi Metro QR Ticket, Claims Exit Gate Opened",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXNxVTg1ZS1mWjBvTzd6ZGFCZTFVWVMwMXlIeG9uVEotWE9UUVprTU1HWkFNZGlQQUl6Z3hMNmpKNVlHQ0lCRGdEanhXaHVZdmhRSnctSnBwWllpOXJYa3JkR1lPUmRhOUdZa0FYVVJKNmpJeWtsTEVrdkg0S1lKdlZQQzlJbFR3c1hXWW96SGVBemF6aEJWTnJDTk9mb3BVWHBXNTZLTjlCejcxSXJpcTd4SnJCeTdrWlV0SWEyTVB3Q0liQkppVUw3VFFRNmVHZ2FsZHNZU3lGd9IB4gFBVV95cUxPeHpMczV3MktWTGF3bFZuaWhQTWZKTllBbzRKbjNjWXFQZk5vLVpEejlXZWVSNllwZjhaVUNwWURhMDYxR0tqWnpWZGxXa3kzRV91QllYNURfczhCVVJjMGJBeERWRkN0NGhPZ21mZTA0amRSMTZaNkpJZXpsNlhVM2JDTkQzOFQycms1UTA2RkNHRUJvRWF4OXpVZkFhMXBxaVRZQXJFOURlWVFZeDBIMEZtbHdZSC1hR0pCSEw0cktQNlhFM3dScm1vM3ktUFFxSUNBbTNFMkc1bGdQMWg0c2J3?oc=5",
+     "name": "NDTV"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
    "id": "2026-12-29-pune-progress-k5w4jn",
    "kind": "progress",
    "city": "pune",
@@ -76,6 +370,24 @@
      "title": "Trial run commences under Delhi Metro Project Phase IV",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYUJ5QUdyZnpRU1VFemI4dlQyYXQ2VU03V1hsNWdRR1hCWWVHM0JYSUtULWxBRHRlZGFaWGZGZTIyS3EtYnFkR053UF9QN3pJMlNpZ0RjYVREVVpsa2tJYlVTblVPVXZjdGNsOU5WanoyREhQc3ZxTWRpam90MnR3N05zNS1OUURsWk04aUJocEN1ZnBmNVJGYm5DNW1ldDFjSVRR?oc=5",
      "name": "Indian Infrastructure Magazine"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-delhi-progress-1pf3dfk",
+   "kind": "progress",
+   "city": "delhi",
+   "date": "2026-12-29T05:31:45.000Z",
+   "title": "Magenta Line to become longest Delhi Metro corridor with maximum interchanges, underground stations",
+   "lineKeys": [
+    "magenta"
+   ],
+   "sources": [
+    {
+     "title": "Magenta Line to become longest Delhi Metro corridor with maximum interchanges, underground stations",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbGplb2VTbnZUcDVHSDk2ZFpwTTBNQk1lOUw2d3JQQzBpRkFkYlgtbjdSaWU0SzkyS3ExaGlyZnNxTDlKWWU2YU04QkQ5VnRaRnlITlNaa1lRR0NNMmFpcDRmUW51U053ckR1bmU1X1RmTF84WHo4ZFp5UW9samV1NFh0SjFZU184SHY2YzRVYXFVejBOUlhDd3lLZ3VZZlFaV1dra0pNaFJVY1hrZXdIZG44RWFXZFRKQTV4RlBFN1ZMQQ?oc=5",
+     "name": "DD News"
     }
    ],
    "confirmedAt": null
@@ -227,6 +539,21 @@
      "title": "Golden Line tunnel breakthrough advances Delhi Metro",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBodHFmU0w2eUlBa1VVSExoS0RuNlJITnJDODRFalV1QURhWVNTMnVVR24tODlXVW1PUG41ckJGMWtmYkIyY3NvWGhVeGxnc0UzbHk4Nk1GejZHdmEta3E4cjhkbkVZbFIxSDRRcDlUazF0OUpJWERJQ1hB?oc=5",
      "name": "Urban Acres"
+    },
+    {
+     "title": "Delhi Metro Golden Line: Twin tunnel breakthrough at Mahipalpur marks major construction milestone",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeEF3eUM3WlpsQVNHR05BT2g4RDVOX0g3dEtud18yMVY0aVJyeWd3VVBianMzSmRJaDhqRXZzanZvaGJ3Z05TMkVrcEtONHo2Nk5EN2E0ZWRlNjNPZzRsd3NSTmM1UXc2anc4ejNfekY1OE54WWowQ3ZLbUlLVGZ3bzdCZ0JDSEFLWFd4R196ejR0b2FzTVprRWtDX0lFNVhPcHNKVUdpNTVzMzdNM2tCYjdaODlIMFhYam0zSl9jMG5NLVBRYkdqbmJUWkU3NnBtTFBUa0V3Zm5fRGpBUy1OUGY1NXhJMmt1R2FlN9IB8gFBVV95cUxQR0p1RDNKNkJmVW94UDd3NjMwWENGQndRcUxfMzdQNld6Z09WbkhCUGJFejFLVkRncHI4MDU3a2kwbVhzNVNsbnZJOV9UNkpFbUdDaUxjYUo3cTNsRzZRMUZzaHpSbVktZUpOYlFHT3FqSXVicUZoTTFub2tWcTJJX2VrZ21RR3lRak14QTB0bWxGUEFYSlNvZUJySjdfenNDOHM5b29iOWJtMnpPeTBud2M3SUxyZ25jcmhnUWdyeGFCNnVuMUl5b3JHVWhWMWVhMmFaM2VjRHU0LUZDdEg1c2F0U05UVjdZR2N1RGFWNzliZw?oc=5",
+     "name": "Business Today"
+    },
+    {
+     "title": "Delhi Metro’s Golden Line achieves major tunnelling milestone at Mahipalpur",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQkhvV0VOTXVJMmR1ZWlzWnBrNWVXZTBJbEF0dHMxdzhPY3I4dWJIbnZhY3l1M2tJczBPUHc5RDFvSkxBMm5IWDRQMHNjZDQ3R3AzN0ViaUdqalNqTU15YVZkalUwajVGY0pyRVdGMk53VXNraVFZLWNacl90UmFWMkhiclU1NWd5U3N0dmNxbTZMN2ZSUGlHaWs3ZTQtS01hdU1tS3ZISFA0MXo4Tk85QTAtNDBWeGNLTXJTWWNOMUNVY3N4WlQ2b2xocFlvbTF3?oc=5",
+     "name": "Magzter"
+    },
+    {
+     "title": "Delhi Metro: DMRC achieves twin tunnel breakthrough at Mahipalpur on the Golden Line",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXFLTXkzbk80azFlYkY5RWdtVGxxdzg1bnBQX29HaWRrUXJ1VWtmYVNKMUROX2Rob3BGc1FEZUMwOTNXWTlCcm1qU05BVm9qSGVuVTM5c3JNaDVNdmlXQzZOV2JSeDZJRkN1Y241WUtEbHYyNjB4dFEzS0lzTXQ1YTR5MU9WQ2VVNU5oNDNmN19tVi1zOXJLS0dJbHViLVNfekVWT0ppTjFmNVNrV1p1S0hNNlZ2dVF1WTdjTw?oc=5",
+     "name": "https://megaproject.com/"
     }
    ],
    "confirmedAt": null
@@ -237,7 +564,9 @@
    "city": "pune",
    "date": "2026-12-28T13:19:23.000Z",
    "title": "Pune Metro Begins Casting 142 Girders For Vanaz–Chandani Chowk Corridor",
-   "lineKeys": [],
+   "lineKeys": [
+    "aqua"
+   ],
    "sources": [
     {
      "title": "Pune Metro Begins Casting 142 Girders For Vanaz–Chandani Chowk Corridor",
@@ -253,6 +582,16 @@
      "title": "Pune Metro Begins Girder Casting For Vanaz-Chandani Chowk Line",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNG5uanVQOE9NNGZsd1Y3T0VaMDZUeFh0ZXlySTJIMTIxMnp5dzdwZ2FUODNtMnh1djMxR0NaUlAxOG5tek4zdV9yaUprZGFITFRHbFE4WndUc3NDMnlqeEJib3dYdm9qZjZxOFRLd1pnaXMwcFJpNXZ6WnozWWVRemlCWjR4LUxPYWxWWEduOHNqRGpPR2RWaUU2MndIYUNkNHItQzJCSjduOHM?oc=5",
      "name": "Pune Mirror"
+    },
+    {
+     "title": "Pune Metro starts making girders for the Vanaz–Chandani Chowk extension",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd0VRbmdkem9zOXN4akE2SF9nbHpGZUxnMm9nTlRnM3ZfeUlxM2ZxbFdPQ3I3VlVGSlQzNENZZUFhNVBvXy1MMVpuN2o5RmlrVkdUMGNhZk5MeVMzZDljeWZRNGxHZVNTS0Y2UVAxMkt0LVMtZ2Q1RFo4ZWhGVHdLZjlpeWpfRy01TXlRc3lqbmtnUDNF?oc=5",
+     "name": "NYOOOZ"
+    },
+    {
+     "title": "Pune Metro Aqua Line Extension Update: Vanaz-Chandani Chowk Corridor Moves Towards Viaduct Girder Casting",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaTNLTDIwdUlCRm1leXlZcFIzbThaQU5YZ2F1VW1Yc182NEwxRldvSXRXRmhaSnc4M3FGQjFGdkp0TG9KSEJmM1Y0aVFCZlU0YjRkVy1FTC1KdGMwLTVpSjJ3cGgtZkJNNWktQ21RZkpuV0QzaFRkMWpuVW1LcFN4Z2w2MER0MjZXSGxQcWFvU19hdmdDTE9ZSnZZck90cF8wQ3cwYzYyc0szSWFDenl4RWZxUEJNUzU5SHZ6LTJKMWRSQzJYR3hpYTNB?oc=5",
+     "name": "Metro Rail News"
     }
    ],
    "confirmedAt": null
@@ -358,6 +697,16 @@
      "title": "Delhi Metro Begins Trials on Six-Km Magenta Line Extension",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MRThWUFFaVkNIRmRWT2NEdS1aYmRJNTJXTFoycnlsVlNpeTBGM1B5S0w1cTZPTVRLcFRvaW1IOWYtYTBncHFNNmtNUC0yQzE5ckFNQnpqcVB2VTd5QWRBLS1WRm0xREdnVTVaWUtLSmdzOG4zV0wyeVRR?oc=5",
      "name": "Urban Acres"
+    },
+    {
+     "title": "Delhi Metro Magenta Line: Rekha Gupta Flags Off Trials on 6 km Krishna Park Extension-Deepali Chowk Section",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbjFFbDNmeHNXdkNrQjYxSGExUVFTQkdfSmFWdkxibWNrQ1JLX21MYmZreTZXMmlqRzVHRkg0U2JmT3lqdXhTa29IRjQxajBKcHZWYjN0ZGFKWGxGNlk5VUI4ZFJTSmZQTldfbkhRVkQ2UURlcnlrOW1QbWFXc1JFaHVQVlRIMHc2NTdiUXJ6U0FRcFN5V1RNSUdUZG9LTXFBMjU3c1o5SlJ0Y1Y2N0Q4RjlmWFd6alY0Z3hGdS1tTDNEdlFlcnR1RmNvZnY?oc=5",
+     "name": "Metro Rail News"
+    },
+    {
+     "title": "Delhi Metro Begins Trials on 6-km Magenta Line Extension",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMEV0Z21wN0w2TlpxcUQtOERLc3htTnF3S2o1N0l2eE4ySW9yTm11VUdHYWdsQWxtbVBTaVVoZmZESzB5MWFuaXBiWmV0TDNZRmxoLTNyWW5xNzA3Mk84VGJHbTBLVk1oZ2cxcUdzbmI2N1hCTVU0OTFOX3hKNVBJSkNEZTZ2dGhkXzF2RlNmeHFpbVgxaXNUTDlZTG5veExQYjRicGszeWxfUWFjOHpaQ1A4TENyZ2IxWkFIYmp6LXVpeC16X2piV21xTzlOUkJ3VnFtOEZnajhhVkFob1lxZm5NM1pHUUp4UUlNZE5mQ2FHdw?oc=5",
+     "name": "Construction World"
     }
    ],
    "confirmedAt": null
@@ -406,6 +755,11 @@
      "title": "Mumbai Metro Extends Services on New Year's Eve 2027: Check Line Wise Timings and Details",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcS1wb1IxbUhNZk9BcEY1bnpucnJ4R1lSdks5NXRwSlNtRngzZjZvS2dNTDVBRjI5Mm9RTVNsWHFDTl83cFBZUHdCX0t5RGRJYWtobWRTNm1VYk5iR0laZWlkQjNtYjNHMWkzWC1ySTlyOE9PaHg4cjRfcC1nZFJRTVZoUmV5a002UFc4Zlk3Njk0ZUFGQl93RzRjXzZWeWNFSnZjRzlOb0FXZzFlV0JFT2FXWEFKTy12ZWoxa3dJaHM2cXJzZ0loSDluNm1YQm9ycGxsWFE0RjVLWmxsR3fSAeQBQVVfeXFMTk1jX2hrTHFzcHpBYmI4NzBqQmJBbmJ2RWZKSzZOVVdJeGtvNHJFaDc5QktTRURjS2RMT2ZHWTdJZmxsTktuUjdxeEVsY1VRMS13Y3BQaHlnNzlZWG9RRGZUM3BpMjJZeFJrWEF1Y2djYXNVR3BfdUdRYllrR200cHBlcWJ6TlEtT1dLUk80Z2ZBN3R4d2FISnU0UmhjNk41VGN0cHFwVWVXTlB3bHVPOXc2QzlOUG56d1pidVYwNlR0aFF5emNla1hSTllqaWtrNmNDWWpBaG9BQ0Q4T0FGZkxReUE3?oc=5",
      "name": "Jagran Josh"
+    },
+    {
+     "title": "Partying On New Year's Eve? Mumbai Metro One Extends Train Services Till 2:40 AM",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeUhmLTN6M2d0VUo3ajRPQkRCTElzU1pyLWoyOUl1NnBFQ042MTVXN0Z1Z2x5OHRzRmFRMDJHWFB2RjZQdFJJckZ1cm04VTVvaE1JTkhDVFp5Wm8wT3lZMm9vX3Uyc3hZTDNEZDhEOW1IXzY4MHA3bWlVclFUV05RZFlRMERMYjF0N1V1ZkRwVHI1MEFPckVyZkF1MlFoOHNLek5XaWo2blVLU2R3a3VyMTc4eUxYUdIBvgFBVV95cUxNRllOLU9ULUJINkFTNWd6eUg2UURyS25tcV9TdEFJQnRYaUhGdTFLZ2l6amZWNVE0MlhMNmhyMEJpdVZyOUhlWEdvUnptcGt2M2I5Zi1zdVU5bEl0QUs0aXhWTGVlSndXNTd6RlR6QXFEYmhhNWV6MUd5MzNldVNPbEVQeXd0NVU5YVBOeFY0aTdoU3ZfRTg4ak5LcGFxVHBraHJSYzNzSTV4WXlkZ0hvb2RUREZINWFkS3h0MkhR?oc=5",
+     "name": "NDTV"
     }
    ],
    "confirmedAt": null
@@ -438,6 +792,11 @@
      "title": "Bengaluru and Mumbai extend New Year’s Eve Metro services, with Bengaluru trains running till 3am and lat",
      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxOWmxLOWN4dzBnQ2NUQkh0VkhqMHRoWTlQdzMwWG1lX1lFMEI0T2pTazNoRk55Yzl3aFRrbWNnTW5mTEVQYlBPWFhpU0Y5MS05cGVXU2FVcUpwTHVIQkVuZmFOUjhyQ0NKN3drS2xLbFg3UC1zRllUcWg1UUcxWGh4WXdfVXRSRTU0Ykw5cUdKeFJTMWFmbHpkcm9QV0pudU5KZ1U3UkMyYVNIdjRLQUI3N3ljRVRJWmdmWG1yTUxjbTR5YVJ0N2F4dms4VXZoRk1sYWREdWxqZnMwM1g2SG15TUlLMERKX3ZVMktmUHc1MjlNMnBvOHp4MUVYT0tpTF9oekJaUFBNaExOM05OWXd0TXF6ek4tQVZUaFNDcGZTT3lWR3Bud1AxaURhZWpzRzJPSHRTSzBTUjJiLWdmZmR5aVM0S2dNcnREX0xzV3c4MWZ3YmhEUncyTkJWazFHdkxycnRoMDVuQlgtZXF6MWRnTjRxYndOTWVZYm55WW9QLXg5UlVTckxPVFlBTGZYNDRUNk5UYXNmRGVvUjdJTF9padIBpgNBVV95cUxPSktTeWFOanVQUmtKUXBHVV84RHlTSVpLT2dNaWE0cktFbmJCOFAweHJQN25YVEYybW92U3otSG9Zc1MyMkdVUGtueGYxcmpKWTNxUDRnZGt3Z3paUGg5TUtIcEpIMXg2c1BQb05uM3B3YnFseTVkV0E0eVVTZDU3X1k0Y0JNQ2JoSlNiZ2NjYlc4YWJHb2pQbUxZOE9VSENja1dTWkF5bUFuZVVjNGFQRGJ0QkhnVmFHWnRGdzMyUG9RSHlxVmZNYXJFYmRrSXhDMEFrTzhKU3hDRTNaY0c5Qm5DUWhjbUhKc3BqTkF1Vi13R1JVcUNMMVVSZWtraTZlNExrM05oM0h2OGVmSVFFZmhoYU1HcnlJR2hzUW94MnhjOTE0aXhqU1hJZlJBMTFna1N4M2FQcmRnekxIcm9QMUpyYXJ6U1JLTnVOSW5GakJxTTkwRnVLRy1HdGZleTNaZkRrelZ5ZFlIS2tHc3BCb0FiWmFWUks4ZWUxM3B5RGFHVnZJcnA4bi04b0lOckVvZ2MyMVRURmwyRGtZTjhwZ0tfWjBudw?oc=5",
      "name": "The Times of India"
+    },
+    {
+     "title": "Bengaluru Metro Services Extended on New Year’s Eve",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ESWRobzVwendOMGpxekhvb0lqX0pUUlN3WXhGQTBTNTFzNjFINkpjSklmRUN1NUdlRDh4dUlSWjBkNS1VcFk2Qnh6Rkx4UTJiVVIwc1JTd0d5OFc1dEp3QUJiVmR2cWw3c1VkdEg3SGQzR20tTVpBeg?oc=5",
+     "name": "Urban Acres"
     }
    ],
    "confirmedAt": null
@@ -806,6 +1165,11 @@
      "title": "Mumbai Metro Line 9: Dahisar–Mira-Bhayandar route to open in January 2027; Key details for commuters",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUVp4Q3BqeGpiQVVIVHVBTGxFV1NkVENXd2p0WDNBV2pEWkE1OXJlWGhWTktVQUlSV1VLMVFGdG05OG1sOGJJVFFrdVRVWnlieWhWc2VGbk5rblZzWXNkNE5vWUd5eERZRXRGNW90TnVkNF81cEkwQ09GRUktTDVXamhTZFZkZHA1Qlh3ZE9ZT0xlVHNPNjFDTjA3OW5UMWVtTFZaN0JWS0d5SGowaTRzd0ZvWU1qQ2VrTWJFZ1pCbTgwNUZXY3plS3ZFa1ZmZks2UmN0WGNLNGhFYWlFZUUyNmhXNGQ2ZFJYd3N0N29BZzNTVDhDZmpVMlN6c9IBgAJBVV95cUxNeTZuR1I5em1rcFFHdHhkak1kcDhkNmxXbzJ6Mkk0Y2lhbXFBLWk4NG5KR0tPN2JOaDdGd05XdXJWSkl6WEhMREdXMTFlVm02ZVhicFRfeWhqODREVENqVENhUzdqbVYtbDB4TUtkS3NPNDd0bDJQYlBBM0h4Mjh4VllZcWZLbVN3S1FmSkVleWQxcURrUU90bndUNFhfenNfalpWV0xzWkZaQUFoSEFuYWRjOGU2UFdIdFM5X0k5clBidThsVjBLNzZTY2RUcEQwLWowUjZ1NFUtY3JoeUg5MlJDVFFFaHFWMXBmaFpIaWJRM3dKVjBJUGt4czktU25i?oc=5",
      "name": "Livemint"
+    },
+    {
+     "title": "Mumbai Metro Line 9 Phase 2 to Open in January 2027",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON3ZaWjVDQVBFSWxManhyNFFfRndMNVBoSXdILXpWRFFabXdPZmVWd2JrWDNWM2xKMFd3TGdMZnBvalZzNlN4SkRNdGJnYS0temp4clZKTUR3Tm5Td2FHUVBhZFlOMnF2NEFUeF9pc3ZPcEFJTml3bnI3emdmV2lVdFZIVzYzcGlubmp3dWw0TFJtN0Jqd3F6VGRwbXdDbUpPaEk3VWNmVUhvSjJubnRZX3VHV2MxNUxWN0ptbjc3Y01MTjZDYV9EUUdDYjh4eHIybXBDSnh1d2hsbVRidldsdmJqMzFpM1BqMGFR?oc=5",
+     "name": "Construction World"
     }
    ],
    "confirmedAt": null
