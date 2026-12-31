@@ -1,6 +1,267 @@
 {
  "events": [
   {
+   "id": "2026-12-31-kolkata-progress-nrx144",
+   "kind": "progress",
+   "city": "kolkata",
+   "date": "2026-12-31T06:55:59.000Z",
+   "title": "Airport Safety Rules Block Kolkata Metro’s Barasat Extension",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Airport Safety Rules Block Kolkata Metro’s Barasat Extension",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96WXlJc2NaNjBzMG11NHUwN2hNZXo2S0YtS0xZZ3ZpV0RnVFJsYWJfYnAxLWdxdFZKSWJLbGhvdjVvRG9xM3pyMzdnZUpWdHZ5T28ySWVESDBxX1JiMkdGMk1SUmhFVzJEVFc4eV9vOG16SkNqWFJmMGpR?oc=5",
+     "name": "Urban Acres"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-31-kochi-progress-lh6xbe",
+   "kind": "progress",
+   "city": "kochi",
+   "date": "2026-12-31T05:46:21.000Z",
+   "title": "Land acquisition cleared; Palarivattom and Padamughal hurdles crossed; Kochi Metro moves closer to IT City",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Land acquisition cleared; Palarivattom and Padamughal hurdles crossed; Kochi Metro moves closer to IT City",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONE4wMnJfTHNEdHlnQmVXZEFmZHJTZWNuX1ZEenlqQzNFR3pxLUR2OFJwTUNQSkV1YmhqclJ5NGtmcnZuUV9ua0tyM2lZa0l1SUwtM0JxREtJT2ZpVER3ZFI4WnpDWnBGR3ZJYmZtNU55X2FxaVo1SnpoQWJxTFNLakFoM1lJV1N6aTBybzNzU0tyME8wcTh2NVNxX1g4N1J6bWY4UlMwSWI0WjZwYmVxZFdEMU1FVXl5blJxcWxwNWF0ZXQ0SXBMck1hSWg2Ri1URTVBajN3dThrR09DcXlObndxNF9Oam02QThmY0xR0gHzAUFVX3lxTE5raUlDdjlJT29IUzkyMi1QTVN3SFRQaWltUk9OQkFkRzJlcWl4Yy1DMkdxTjQxeHRiVllPdnNYOEp0MDlMbnh2eUdPbUJHTC1ZT2s3dVQ3N1RyaUNZMXRGSnlCa3RJZWVKX1U3YUZUZ3BmakxrMk9FalNaeTNtVm9JMmJXeWFWNVVqdXhqd2QydGJEZjJ4YVp4Wm9CYjlOMThmWlkzZmNDazZvcWNnUVlMeFpMbE4wRHJuenhqTERzTjJvWkFjcjd6dlUwalBWbU51QWxIc1hnanpQY3pQVWl6ekR1Sldtal8wTDJXc3Rmc2tJSQ?oc=5",
+     "name": "Mathrubhumi English"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-31-hyderabad-progress-e8fo1j",
+   "kind": "progress",
+   "city": "hyderabad",
+   "date": "2026-12-31T04:35:37.000Z",
+   "title": "New Year 2027: Hyderabad, Cyberabad announce traffic curbs, drunk-driving checks; Metro extends services",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "New Year 2027: Hyderabad, Cyberabad announce traffic curbs, drunk-driving checks; Metro extends services",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdG5PNWZOYjNUT2FtWDVOWXNkRWJjSy1OY2VydkFybFNWRWphWjhKVVN5TE1wbWdSLXRJYklVMkNhQnY2bFp2ajFjQVBHNHAxdnpsOVMzNEpXOE94SzZJMlk4aFdLa0pRWjgtNFFKTVlzYzcybXJzcmRVVG1CV3pIUTdpcTUzMlZJN2JqRmRxOURyaVJ4SzV5SzZYam9pTG1rMWhRSXJWYjdad0tXY0l4SXFwT0Fsa0szU0o4dkNoblotT0xySzJXUlVZZlNNUE9aaGNWM0UtQ0ZRdkIwUloxM2FFWVNKcFBRZnV4dXRCZk9aemlQVXdiYVh30gH_AUFVX3lxTE55Vk1XVW9OTkI1b0NYeEpPSk5HU3RsbW1DQjRwUENtSjlhUHhHbFhVQlVtUVN4ZHBOaTNjNlpDdFlwLU4wSGhMaC1zSVFVMFJ4X3B0VDZYeUpIZGVnb3dwYlZpZnRQaEVxOEZEcFhrOFFpMVdnQTVRUVRxbDNnSGFSWjVtMkFwcW90WFo2QUVpZDZkdmhZZWMzQ2hwUm94THRPX3Y2YjBPWEtPQXhZMHQ0SEFnblR5eDVuSzFsOVdvb2JObzRRUmJOLXVTQlVWMGhoSzNoYUx5Y1FtV204RlBIdEZyTk9ERGZuM2R5Uks2TFBNcWZjY0RqUjFhTTllVQ?oc=5",
+     "name": "Moneycontrol.com"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-31-mumbai-progress-1nwo64u",
+   "kind": "progress",
+   "city": "mumbai",
+   "date": "2026-12-31T02:12:32.000Z",
+   "title": "Metro Line 9: Second phase from Kashigaon to Mira-Bhayandar to open in Jan",
+   "lineKeys": [
+    "line 9"
+   ],
+   "sources": [
+    {
+     "title": "Metro Line 9: Second phase from Kashigaon to Mira-Bhayandar to open in Jan",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZVpvZm9aVDZlN05pYmszS0FRcVIzeGlsWE4wT1J2bTI2LV9McFlWMjNDeFA1b0stNERodlVVNDB2dW51TjJRc1pwOTJsQS1VUU5FblNlcUNNT2t6eC1kdi1CUEYzMHQ5b2wydUpfVk9nNXhoNnE1ZHhLajByU2Nzc3BDX19kempKbUhwSWN2alFVY0d0RlVoTl9mOXlzamFiOGYwcVBkUVlIVC1FRWd2TG5WZWwyaWxVRFZkLTg0OEExaWNnaFRuU1AxVjNpS3pabHA4YmJyUUQ3bUV5Q3VWbUJ5Vi1Ea0NLOUE?oc=5",
+     "name": "Mid-Day"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-31-indore-progress-blsqqn",
+   "kind": "progress",
+   "city": "indore",
+   "date": "2026-12-31T01:30:00.000Z",
+   "title": "Indore Year Ender 2026 From 17-Km Metro Expansion And Double-Decker Flyover To First Underground Tunnel, City",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Indore Year Ender 2026 From 17-Km Metro Expansion And Double-Decker Flyover To First Underground Tunnel, City",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNOUlFRTQwTmk1M21JT3hDYnV1X3c1YUdrcXZLbGRYeWM3UXNsWVJGd0k5RmxpNW5md2dyZlg3S2h3aTNRMHdOd0p1QUxfNFVyUjFZdGJaME9WbGVaa0w0YjIzUkd2eEZBeGcxZUhyRW1Va2M4dURvWXVvY0hHR1hCLWRLQlRickpRTkFhTGpBcklsUGJ0NXV6bUI4V1pMQ2hjbjZqMk5XS2VkUkotTFFkekg4SWdpZnRwUjRRWElYeGlfdG9KZVg1V3JvanREYV9KWk5INTlxNGtfTk9IUE15cmxnWGxpNmZsRGt3bjdiYkNDLVdNNHdHY25EQkNUcllpZnVtZGxfZFZJMUxQcXBzYU9nTdIBmAJBVV95cUxNTEEtTHIway1YZUpSNjNxZTJfSG1rRmZmdE1vbXlfNjJpaV8tWkxYcms0ZHBtSWJBYk9UVWNwRjdGdjQ3YU9nbklkdmpwTi1nZ2htbkFRcmhqZDc3OWZDeU5TU3I5Zmtqb0pqMmNzV1dOSk5oaWFfX0xsU3QzWVU0X3A4SE9rU2Y4ZExYWXlEQks0UGZsTi1kR1BfZXRqNHBYQWFEamlMWldkUmNDZXZOdEx1YkluZ041bUdLYlhoNy1fYzBlWVlfQXhzZnk3WjJuSXl1NUxZYXlpR1hQN1FXR3hhQkFDUGpiVEw2b2FPNlFxQkluTzBIN2ZMR0ZpOW1scG5NRURpXzZDdm9hNEs2R1JYY3ZIZGV6?oc=5",
+     "name": "Free Press Journal"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-31-kochi-progress-1wr5hj3",
+   "kind": "progress",
+   "city": "kochi",
+   "date": "2026-12-31T01:30:00.000Z",
+   "title": "Land acquisition for Kochi metro’s Palarivattom and Padamugal stations completed",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Land acquisition for Kochi metro’s Palarivattom and Padamugal stations completed",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeng5MWc3b3RTeDBSeW1YbG1jS292WV9BUnJFSjRiYW9vM1gxREFyZGNYeE9uS2dGaUJsS2d4TUxPYXI1OU4zZWtGRl9KWHZ1MHFrYmZ0eVBfelZHbWl2cWxXR3ZZcDNrbkNoWEZaTmVFTm0wd2VFMUIzeG91eTM0VWtXTml1cHZqZGFfMWZnTjU1MWxpc3RRRzNVeUdocjF1bi1wQS1ZR1gzeURiMFFIUXpNLVBFVncxMDk2cmdQWG5MeTlKRi1jUU54TGhPOHBvVjBQN25tajJIRWhjcHfSAeQBQVVfeXFMT1VyZUdkTDJ6aGdINGhXTmdCREVKMXJVQmJrS3ZkLWFsdDJvTUJfQW5jLTRQejVsdVRnYjVVU1p1YV83ZVBUc0NkeWVhS2RqSS15dU41M1RYQU9TVEJIcTdndnlhM2o3VUhlODRHdDRQTmNYaVJ3MEdNNkdYSXBvS0RUMGgtRmthZXM2US15cjlmQ3lGUmdlR2tEcXJUR01HYXZnZE5jT25vRzFiSnNaTFpiUHVjeHJESzFwaGkwaFJXT3FwbXNCN1hWRTNzQ3h5Wm9leWhCVEpjaUZBdnMya3BBQmVq?oc=5",
+     "name": "The Hindu"
+    },
+    {
+     "title": "Land acquisition process completed for all Kochi Metro Phase II stations",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0RBUWlRQjRnN3VWZFlOVWxqSW8xWVVhT0tydXhnSGhCWllfWjFZZVg2M1hHNUN6ZkdiQkZhQkp0U0RJcFpzcERRZXMtNkFsVWxQZVNXZUFkSjNTVFdqWlNyNzZGb044S2l0U3JDZnZ6a2pIWkVhcnJ5QWx4Q2c4MWFIRGVNS1JsU19ENl9DR1dPc1o3Q3VoalNtSUM0RFR5WEM1aWpkRjBEbXJQdHV3eTgyeUhnSHBhMmtwLU1iclExUXgtcmZ1clFOONIB2AFBVV95cUxNVGptazBnSDJOT2tuRk11Rkczd3ZEUUxSeXlpOExmVTlpdEotekFkX3Y1clJ1VHd3dldydngwQWhpNjk5dDFtSE9xc0VlakN4M0p4aEZmMTRUOGxsUFNKLWlYNE5TOTg4TGlFQmMzVG9vZnVua3lIRktqcjNKTk5Bc003SzhMRElnSWZPYnpGU1BuUnhUbmlVbzN5Rl9aWmZiellwY3RQbTlYYzBOS1p2ZExzWHdpbjM0TmZzVFl2cjE3anZoWHM5UUcwbWRlUld1dHZGMFFPcTc?oc=5",
+     "name": "The New Indian Express"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-jaipur-start-1l7ppz0",
+   "kind": "start",
+   "city": "jaipur",
+   "date": "2026-12-30T18:39:51.000Z",
+   "title": "Cabinet approves Rs 13,037 crore Jaipur Metro Phase-2 project to boost urban connectivity",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Cabinet approves Rs 13,037 crore Jaipur Metro Phase-2 project to boost urban connectivity",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNblViUlduelBROTVHNHUyWGpOb3NnNkszZGJ0d1JEcGlPTnNsc3dKY2F4dm1sZmllbVZsdlNkZlFzeGRPbUZHSTk4N0NoVXZ5TVZqVXZjR2lyYTN5eWFPTHJYMV9QUzFCNTBvUmxLdEhmQS02cFNSN2ZOZ2NtUXVsNnpWR29qNlRnOEc5TE9rbk90QVFpWHBDN1NpODROaDZIdWN5R3FWRzJmR280cDVfNXNlOFU?oc=5",
+     "name": "DD News"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-ahmedabad-start-x15ufb",
+   "kind": "start",
+   "city": "ahmedabad",
+   "date": "2026-12-30T18:35:09.000Z",
+   "title": "Cabinet approves Ahmedabad Metro extension from GIFT City to Shahpur",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Cabinet approves Ahmedabad Metro extension from GIFT City to Shahpur",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRGJiZ0ZsMUVtLWU1czg3TF9DLWlBWkhlTkZ0ajhkenpHNVZ3WnBFci12cEh4SEFoeHJKVTRtY2FSZk5LaFFpUjZKSWlKdThOcjNVXzYwTWRrY1J6UWRpSzZDRTNGQVBNal9hTnFWcnd3LTFIME1kQjFMX2V3SWxrVmpnVGI1VF9VakkwZHE2QnBDZDhqQS1XV01n?oc=5",
+     "name": "DD News"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-meerut-progress-1fmj9rs",
+   "kind": "progress",
+   "city": "meerut",
+   "date": "2026-12-30T18:22:15.000Z",
+   "title": "PM Modi to inaugurate India’s first Namo Bharat RRTS and Meerut Metro today",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "PM Modi to inaugurate India’s first Namo Bharat RRTS and Meerut Metro today",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQkZGTi1na2RSaFVObTQtMktYUm9nUmdzUHIwVC01RTNKZmNfQ0VieDhsYnZaOTdEZFExUzJJdTFrNXp1NEgwM212UlltbWpfQm1TclRGdUI0T1d5bVFtTW9xMDM4RUpLVTU1SDZWeHBpWG1zNkRnTGtHMm1hM1RsbXVVek9fMlFfczN1VDR6bldVdUxDdzZVQXhKSV9iR09rRFE?oc=5",
+     "name": "DD News"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-pune-progress-1x963j8",
+   "kind": "progress",
+   "city": "pune",
+   "date": "2026-12-30T14:08:16.000Z",
+   "title": "Pune Metro Extends Late-Night Services To Facilitate New Year Celebrations",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Pune Metro Extends Late-Night Services To Facilitate New Year Celebrations",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb01PNFM4MElFeFpyN0p5SHdSZjkwZXBERW1lenQ3VHZSbUR0Q29KSWpBazlWUzRkRVN4bC1yblY4WHpIbjlMN1dkTzhaWmxzb2doSW56MVZpMVJlbllrTEF4Nlp5SlphSnFJVk9Rd21GRUdkcEVmT0JsdmpwRFAwV3p1LTVzcXRGcGtoWUhzYnEzdGZPZEpnOUhVYUFLcUpCeUhOMHluRjhRY1pBUGtNQ9IBtgFBVV95cUxPWkVGS2NSSTNlYThHQTltUXZYSXh5a3ZCNWNHWWFVMDdiMEVLbFlxZHIwN3BDZWpSSDFJWTEycVZpWUo4X0YtRGFOcmFvR3UxbkEtdExEREt6VGVUdjdvdE4tNDJIdURrZDFPTUJUUUhnX00yc0ZvR1NhRG5zQ1BQSm15VG54ZVh4VFJhQ0Q4RXhERFdjSnYwT0MyRnJ2cTdVTG54cENFRnJNdVhYMUVYdGRJZnVmUQ?oc=5",
+     "name": "Free Press Journal"
+    },
+    {
+     "title": "Pune Metro Extends Late-Night Services for New Year 2027 Celebrations, Trains to Run Till 2 AM on January 1",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa2xzRENUaXZzQ1BuamYxbnBiWXNTd0h4YXg2WHhxRnF2YWJZWk9Jc093MU5aYlh6NGpKRDZuam5FYXFDTEJtVXgxYmc1R3JPcEJrU1dFVklfeVA2WUZRVFlEdzI0aWVuYVNoSkd0X2JYYU9HNG1scmhlZklDRVJBaTlLeC1taVRKbVpDMkkxVng4QkhaV3hQMnBvMU00NjBPdEM5OTE4NG1YZVdOVEtSNzZBQVJ4Tm9ZMkZaT25UWER4M2JKajd3aTA1NXVRVWhTSkIwSzRSeHRubzAxaEHSAeMBQVVfeXFMT25PNTcxZUc3ZHZGM1BxV2JOMFJWdHA3RllQTGFrOWt1aE0tYXBaT1dNR01EV1dxem9iR2twMllmTkNaOUZwdnluUEFHbzI4VEIwLWhVUGpCbk9obWotM1llQmU0eTFqamdycGpqNURMSi1pek5mY0szUUU0SkRJdl9VLVpmeU5LQ3RGRHFpNWJJNGJlNTFodVRQLWVPUXBDc0Nkd2lFaWdSSDNVWmt0VE5Kd0ZVUHY4aGk0ZlowN0lBYUt4eGRfekZLNTllbU10UFRYVExLRkRXYUs5UTFMRXF6Rms?oc=5",
+     "name": "Lokmat Times"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-hyderabad-progress-1nvqssy",
+   "kind": "progress",
+   "city": "hyderabad",
+   "date": "2026-12-30T13:27:50.000Z",
+   "title": "Hyderabad Metro extends service to 1 am on December 31",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Hyderabad Metro extends service to 1 am on December 31",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIeXZSTm8yYWZKMHV3U21NTzVsSWNBeGpXeGpuSnlnOWt0dzZ0TXk1T216SUhWLXEwYWtoc09PMTNUNXM1WWJfOXNVdzY4dVpIT0had3o3OXBFcDdXMlM3cW1UUVpSNjdVYmtaeHoxUDFMOUtqR1dBU0R3?oc=5",
+     "name": "Urban Acres"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-mumbai-progress-rl75kc",
+   "kind": "progress",
+   "city": "mumbai",
+   "date": "2026-12-30T12:25:19.000Z",
+   "title": "Mumbai Metro Line 4: First train arrives, but will depot delays affect launch?",
+   "lineKeys": [
+    "line 4"
+   ],
+   "sources": [
+    {
+     "title": "Mumbai Metro Line 4: First train arrives, but will depot delays affect launch?",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVnBDMlJ1MDNzQzlpSC1HbjJxR2lSdGxiY0lNNmIwYWljQzFZa3JRTTN6bkF2V0hLQmMtSzRmTE52aF9obGFpWTdzZDJaVU1JcGtlVUxoQ3o1RmlYR0syUFQwNjlXb0lwZzFBTlUyVDJ5UHQxWng5aXlmbURtdEdCbEY5NTliTHpnR2hqUjRYbG9HVldIV0ZPRzFZd0VTOGxmZHhWREZJTnJyOVZVSzhTNVpKbDRBZjRQSUs2azh6NVNpc0Fnb0NQbXRBTEVQOEVJbnJkTFZFR3jSAd8BQVVfeXFMT0NINmlzS3RHLWQ0OU5rdzVQS2VtcXhsUHB3U2dGaHZKeDk0aDNudGRNR3BRZ3p0Q016dHMxUnlxY1p0bzlZaFhHa1BYbGthaE93R01VbEtsRWNtZ09PU0tmVFlidVg0bmY5V3d2SktsT1FmUEpjZnVDdUttMlI0TklrTC1BUFBrbmNraElBYjdyS1VveTJ5Wl9CUkZ5WXYtaGtWaGZRVWZ6M3Q4c2lNUnY5S2hQc2JzQ1lpX2FwZGk2ZnVFNVhVMnpTTnN3V0pQMDdFNUJJaGZHMEZrUDZNZw?oc=5",
+     "name": "The Financial Express"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-bengaluru-opening-o7e72q",
+   "kind": "opening",
+   "city": "bengaluru",
+   "date": "2026-12-30T11:30:00.000Z",
+   "title": "Namma Metro Pink Line South Bengaluru Section Opens",
+   "lineKeys": [
+    "pink"
+   ],
+   "sources": [
+    {
+     "title": "Namma Metro Pink Line South Bengaluru Section Opens",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3c3J5ZERiUnZaNUVxd2U4b05XbE5zc0FUcjQwOTVrMlBMMUJ4QU5hYlpnalRrbFFSZ0tNRFpNZTMwNDRSbmJHeFJuOUQyN3Q5RFNXUE5aY0JDRGVUNWRrb1pjNVBqZDdzR0t0OFRQb1lEZ2hkcEVSRjRB?oc=5",
+     "name": "Urban Acres"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-bengaluru-progress-r30z0g",
+   "kind": "progress",
+   "city": "bengaluru",
+   "date": "2026-12-30T10:45:00.000Z",
+   "title": "Bengaluru Namma Metro Extends New Year's Eve Services Till Up To 3:10 AM; Police Beef Up Security",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Bengaluru Namma Metro Extends New Year's Eve Services Till Up To 3:10 AM; Police Beef Up Security",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV0dvMFFiSTNLaFVuX2dKNm5vSDhfLVF1X1JXYjhrOWFfRk5wV0RueFY5bExTeTFGVnpheHgza0c0a3BnSDNGd19jaXZQVk5CeHh1dWw3MkJqRFJzMmRXSEp1Rk40eUYzUXZfeUtBQ2ZUVVBpV0tBZnU2UFJSVHFpQjh3V0ZUSklaTjRzNENIVl83QUxuMFF1TlZ0T1VIc0FqeE5WTnNUeGswaGhMYTZlTFZFSFBGQkhvemU4OV93X0NWYXlCRXhzUnczMmZmYkFLaU5TTTJlY0VmNG_SAeIBQVVfeXFMTTBSeVJ3ODRlRl80UENlM2gzczlNQnFBU09tS0JQQTdTd2YyNHpfbE41aGdyYUxsZGJmc3ptV3ZSY1o4OVpNdUhVaElkRU01OHJuMzFSVkt6cWM4T1RJX1p2MU13aEgwWGt3anNmOVk3YjliVGt0R0FqWEJ0ZGVpaXpvbXhndlQ4SW14RlVUVnpLM3J0SHVrSDdLdmdQdUl2a0FnYVhZT3NzaGw4c0hTUlAtNDdXLWhmTVdTQ0hpZEdSSHgtWlMzOGhFZ0NwdklIVTNtclQxNGpidzVYVDN0MFlWdw?oc=5",
+     "name": "The Daily Jagran"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-30-hyderabad-progress-1pbu2ag",
+   "kind": "progress",
+   "city": "hyderabad",
+   "date": "2026-12-30T10:05:58.000Z",
+   "title": "Hyderabad: Liquor Shops, Metro Timings Extended On New Year's Eve",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Hyderabad: Liquor Shops, Metro Timings Extended On New Year's Eve",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaEVGZWNVMldra29KRG1vRXh5YjRHTHRsb3JJSmxRdkdFMkcyaF9BeGZwMFZNanViVzlZUFpKNWVwUFJOaERtcENQeEdaVDRHN01RRVFXLWtfdVpxSHlPb214ZFEwV19odFJoMGNBZVVzLUpIWm1Va2lSN3JNWENPbE1XcE03YVgzUm02cnNMcXF0UjVHX3VxT2xiNk1lNTlfdlhudmZlbEFtTEZSRDFNN3dMaWQwUGlWcjRkeTRYMHdxMExZRTlUaEVR0gHPAUFVX3lxTE1EcFQ5akhfMV9UVlBidFNMVkxfcG9PMUZRelNJQUthdkgyN2xUZXlNUTVDa05hcktpS1RaLVU3MElLZjZwamlwUGxWX1RYRll3a3BYWUtwMGt6UHBnbWMzdVR1d3M2VTV4SUk4Y0EtOE5YVDM0Ul9qc2lJUHMyNDJibHliaDhtbks3anhneERHQUc4bWN5WG9FRENRZG93R0FfRTNyeWN0WlBGbDRsV3ZFVXA2TWltWG41eF9LRzFDWllfQTYzaU4teGF1aWJxaw?oc=5",
+     "name": "Deccan Chronicle"
+    },
+    {
+     "title": "Hyderabad metro, liquor sales timings extended on 31 DEC amid New Year celebrations",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWmhsYzd5YnlWSnIxZ0V4STduS213eTJnQTBTQW8tWDQ1SmxsM1cyN25xeG9pd3lnWHkzQjJKLUwzMTFsN2cwUmNCV3FkMlRKNzk3LUR0SVFIV0l0dHE3REI4Ny1wWUN4b21HVFI1THZpMzlpRzl4V3JSLTVFRUhxb0oxRnhJTk13LWZZUDc2VjFMSE5nT09hVUVpZDd2ckNkbHZvZXhqejdoaklWbUxjZE5sTXBYRmQwOGx1U05lTW9NS19FcWM5OW01UzZ4eGxFOFpwNzZoZk_SAd4BQVVfeXFMT190SXdYaFRwNlZKTFpFbVEtZUJqTjJWa3VyaHloOXFiSV9kWlFnNGVZNEcyaFRBa1g0S1Ftb1VkdWZMamJfVjFWYU5BNm04X1M3ZDMxeF9zWmlHWXRCeFhVbjNEY3VLbTVqQjNHTmNxQTlwQm8tbDNHdWZpUE1ncEpxbkdDUW1fcnotUmlmS2VVQkZPcVlGUHBRRWdXQnJfM1pwWnZoV1BGd2VKYkNBMy16SlNNX2hOZDZweWhIdzNCbnJhMFdhSkVyMy1ndW1HdmVCaEV3X1NRWG5tRkZ3?oc=5",
+     "name": "The Hans India"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
    "id": "2026-12-30-bengaluru-progress-1brecsi",
    "kind": "progress",
    "city": "bengaluru",
@@ -28,6 +289,26 @@
      "title": "Hyderabad Metro Extends Services For New Year",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXFfMVY0SFdxdlU5NzY2QV9pME80YklvS1RaVWpvczNtUGV2VDl4ajY0NUplUnRhcW1yemdhT1RSa2M4RlItWjB1bUVxQk5rcmtiM2w3aHBUa0lVRUl5NXZuTEFDVUtMaWVmelJUbEVVbHpxbjlaSmdrbGxGYnIyRXJYbTVDbHBPM0xuN2NLc3R4U19iTi1zeA?oc=5",
      "name": "Gulte"
+    },
+    {
+     "title": "Hyderabad Metro extends New Year’s Eve services until 1am",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqNWZrX0VHbXVob0k4amRaUFBFRnVQTHlBdDE2Zk9iXzk3V1ByYlNscFdrVXVkMFNqOEZnYnNtTmd6ZU9TYU9ubVpsRllwakhOdXo4Um1SNGlrZlN4bV93emxTenBWYzlZXzdPd1h3OTNmY3h6U0sxbA?oc=5",
+     "name": "Hyderabad Mail"
+    },
+    {
+     "title": "Hyderabad Metro Services Extended Until 1 am on New Year’s Eve",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tVGR3aGttVnBENXlxcW5kcG12UGxhOHIzWlR1REZVb3FqZWpiRlNtQmxPZDFTLTdzOS1QUUpPUEdPQUxTb0JEdURIeEpBWFFrZGlxcTBHNW9QUGZkWkpTXzVCTEFjMEFJdE9aLUhqTWJHRnN5RFBHc3lR?oc=5",
+     "name": "Urban Acres"
+    },
+    {
+     "title": "Hyderabad Metro Rail extends services to NY-eve revellers",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2RiLVdrVzllTDA2UG9sVGtVYUptSTdYQk9kQVJSM0JjU0RaY0pRV0VxSHdOdS10b09CbWhteUU0bjNieDZNYTJXWjFNTlJDNnVCNWYzTzdZMVByMndfOWVZZkpEU1VxMDk4SmtobER2NmpOYW90aVhzcDZmYllLeDdSeWMwaTlYMXFQRGtUM091YnpSX3JidmlkOGRHU0NIRThtMjduMnVQcTVBY09DVFhyWHFFZmPSAbwBQVVfeXFMT0tIbEhadGNSTXRTSHV3R0FmRFZqdUtJSno3YkVuWnl4bDhZYXN4RWpLNEFHeVVGVXduWmYwQnp3ajVPTHhKLVRUNlpWWU5rWWhqV2I1T2kxcWV1ZzZRcG5hU09ockk2R0FTdkhPTUxVZ3lKWHU4UnBjTl9aLWU0cEl6YjJRVGVoM0UyQVRxcWJScGRkTnZINXhzSU9GVUFTU251RlhPQ1d2VzlWdmVxX3NFM1kwbzA1YmZ4V2k?oc=5",
+     "name": "The Hans India"
+    },
+    {
+     "title": "Hyderabad Metro Extends New Year’s Eve Services Till 1 AM, Check Last Train Timings And Traffic Curbs",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUUNfakpzcVkzRGd4MkcyUFBtSlYwVUw3NUhjUV9QSW9YUm51UVNVOU94Sm01b2trbFpVcGVlV0hNVUo1VU1DUXBTUE9EcVZDMURXY2w0WlI0MVdodlFwN3YwOGlMQ3UtOWhkVHBtbWxrLVNXLVBXSTE5dk1tOWtJTUtJY0NJNlNxVHpPcWxOd0xoQUZPWHZZNVR1WUhNdFU4RTJyMGVQTEI4QXFNZWRSSXdGVWY3d3M2VGUxbzRuRUVyeHFfSEx4cHE2TDhjRUVQU3Uwb01mSVcwUjVGbGdLcQ?oc=5",
+     "name": "Oneindia"
     }
    ],
    "confirmedAt": null
@@ -44,6 +325,11 @@
      "title": "New Year’s eve in Bengaluru: Traffic restrictions, extended metro timings, and security plan revealed",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQS1Ua0ktUXlQX3dLeWFmM2J2NVNWTXRuNzB3cGgxV0U2YmpCNVFxdkpVUnNWejlsQmhGRktGdUxUdG1uSm5BOWx3LTFvNTc4SmdlNm9YQUROYXprSDlaVmlXQ2NxdGlCYnA0MEQyUEpzMXNkcTVkV3cxaHBWYmZ0UWVnN1ZIU0V2LVJqMndWWGJ2TUJRdUV4SExhSjJ1cGZfa0xhSExtSWRtM3NRMGdfcHJQaENHbFNTUjItaldydWtwYXhrMFQ5Ti1fSWtWYV9P0gHWAUFVX3lxTFByQzNRZ1BSQTFqSzlldXk0MEtoVjBrR3c3dlY4SzRMOEUtaXVPcVpiU1FLUDB4YWRpMDRVaHJBU2lpYzBrN2RXZDE4WGZoTF9FS1o4NUllVE1BX25sbVpSa2ZoVjdiaTdnVVNkT282N0liQjA2M1B6TU45Y1U2Rk1JaE5CMi1QYjZlV3BFaDA1U2U4Yk5FR05DazNWY1VWeHA0SXF0eHEtdmVndHJaVkJ6V25GRG1ld2NSdktHSUtONkZlbjExT1ZfeHlZcWUtSVpBQXlGNHc?oc=5",
      "name": "Mathrubhumi English"
+    },
+    {
+     "title": "New Year’s Eve: Bengaluru announces traffic curbs, extended Metro services",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdFM0Q2ZmZkNCWnJhb0pFS0EyczcxM2c1Y3NNV3UxLWdUbFg4YjE1bDBGRWJHYW1hLXNucnZneGVnRTlGbldWY2k0bTZ3OGRDWGw1R3NjYTZXaU1obmRpSlpDSlNxZ3RxQVhCVDc5cWRNaXh5N1pzV1U5SzBMUExYMGt1UU93c2tlNXczN2c2a2dyRlo3bEI0c21lLXl1SzVjX3BFVXlZa1RDNFhPLWd5RjZwMXZ4X0NoNjJhNkZMNkJOZlRqWFlaWGtvZ254d9IB1AFBVV95cUxPUVg0T19WR1JhTVNudTRmTGNLdGY3UkJhQ0JGUDlXRHJyRnlZak5xbndiQm1walRGWmxkZkl1VGJ3MVo3aDFyaWFVSGZXaTQ2YXM2X0hidkNMRVI5SEVMRk5IUjNNMWVkdVdIWEpDcE5Xc2Y5cmp0ZVNOX1ptYW0waVQ5WmVFS011d2tSdy16WXp0WWdiYkplTWpfdnZQd2VFWU5TUnlRUlJqNF9xcEJqNWJwZThPaDNXSEVBSTZ4N01lek1xSDBZM2dIY29oWFE0LUhkaA?oc=5",
+     "name": "The Indian Express"
     }
    ],
    "confirmedAt": null
@@ -60,6 +346,11 @@
      "title": "Bengaluru Metro extends New Year’s Eve services: Check last-train timings and route changes here",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQWdldlJtTEtNaEJmRW5xTWFUVUQxN1lZSV9CQVlNT0UwaUs4cFV5UDF2NmowN0J4NlEtMlE2ZGJyWlNkT0NDem1tTUI3NGYwbE5XZmU4X2lSbkZXbDZJQzAxWXZnbDdfdjliMFB1MWd4ZVlpcm1rM3JBYlNaLTVvVUNBQ1R5NU8wR3A1d3l4TTJkRzVDVVR2M3oyQm1pMDR0OGMteEIweFAydzYyQm8xUkstVVRqVlQ0Skp3RC1hUmVTa0FKMF9nSnU1Qzd3b0pGOTVfUVJMUkE1N1Q5emUyQ3RhSFdNZ0dsdTRfVnFXdWl5d9IB-AFBVV95cUxOU0stX1ctS0U0U1J1anZZYzljSHJtNXpPYjNvWmRIeUlRQ1RQTURSOVZsYW1uOE93V19WSkY4a2ZkcWRFdURONWlqVWYzUmxCR2NrNWNibVl5RnMwODNyQlJUOVNrZ1d3TEJyUHRlUTkwTjBMemxUUEQzZFlkTGFmMGhXUkpCWGtseThHeVZ1czVfZ0FYVkMwYUZ1THNhc1RTLUlldDdESF9MTHlGM0pQQzNlWWVCaGgwcGJBa3ZwMV9oaDQ0bDQ0cDBIbXhnY2UwMlFJMUNIY3pWX0VRdnZuTjNZbU9OanV0STM4RGRmVlBrb0txMjA0ZA?oc=5",
      "name": "The Financial Express"
+    },
+    {
+     "title": "BMRCL Extends Bengaluru Metro Services for New Year Travel",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10R1Q0WnhwTEl6RWdFd0h5NDdnNTFDTzBLd1dqS0xuMXdqNFdnYWFPVzlNTGV4MWwtOTQtOWgyS0c1eW5kS2xPc29RREx2SW5zWmpBUnlvQmVZSEZ3UFZIeTQ1UWFkal9Ob04wUC1lSDBBQ3JGQTVQTGxR?oc=5",
+     "name": "Urban Acres"
     }
    ],
    "confirmedAt": null
@@ -172,6 +463,11 @@
      "title": "Madhya Pradesh: 10 Bhopal Metro pillars to be rebuilt due to alignment errors at cost of Rs 14 crore",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYl9LZkxnNVFmWDVRUk9XSlVhdXo5blRVY20xTWhkMi1UTFlVRHB3TDFPWDg2TlUzSnJXM0V5ZXlNS1NveVJObk1uLUFQa2Nfam5WcWVPcVhLanFBSGhiWTBYa2ZsUHg2S2NiNnIwaW9hRlUxSmNOX3gwbk1mckw0VW1tLUxJYnFaOC05Ty1nRmZOQm9GQkhrc2g3cC1SZG50UGI2V0dZTm5RblgwZFVyaHRtQVhSZUJPQWxxNERENXNvWnhIQm1ZWNIBzgFBVV95cUxNTnVSbjNpT1FfZlRKSDBSZC1IUVVYdnUxcnloX1QtYTN1WlF1bWJ5eGlFRnJmQlY5S08xM2RhdHBQVlhQVG5leElFV1ZuMU5PVTRLLTB6R0ltMzduM2JiWXlwMGgyZnk1X21FSmVjZS1fRkxqVEdFdXEwQjFhZGQ3cnN5QnRTZTk2RFBGNlRoQzhzcTU1TGw5TFBMb0M3TklMUnJJNWtrUnBKYW1saTh5VjBYaGtWZEg0b09acklaUU1zUVk3U21Nc1RUVFdzdw?oc=5",
      "name": "Scroll.in"
+    },
+    {
+     "title": "Bhopal Metro News: 10 Pillars Misaligned by 2 Inches, Reconstruction to Cost ₹14 Crore",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyMGNLaHVJWVRXcWY5MEFkY0cwU0h3ZDBBVFppSWJjdzVvb0o5cGhHenZOMXA0U3dKcktaWGdoNkQyU2lfTlN6QzZQaHhXTG9EOWM1ZEpYNWlXVFlyNnAxU09KQ0NrQ2p6M25QQg?oc=5",
+     "name": "oneworldnews.com"
     }
    ],
    "confirmedAt": null
@@ -290,6 +586,22 @@
      "title": "Man Says He Used ChatGPT Astra To Reconstruct Torn Delhi Metro QR Ticket, Claims Exit Gate Opened",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXNxVTg1ZS1mWjBvTzd6ZGFCZTFVWVMwMXlIeG9uVEotWE9UUVprTU1HWkFNZGlQQUl6Z3hMNmpKNVlHQ0lCRGdEanhXaHVZdmhRSnctSnBwWllpOXJYa3JkR1lPUmRhOUdZa0FYVVJKNmpJeWtsTEVrdkg0S1lKdlZQQzlJbFR3c1hXWW96SGVBemF6aEJWTnJDTk9mb3BVWHBXNTZLTjlCejcxSXJpcTd4SnJCeTdrWlV0SWEyTVB3Q0liQkppVUw3VFFRNmVHZ2FsZHNZU3lGd9IB4gFBVV95cUxPeHpMczV3MktWTGF3bFZuaWhQTWZKTllBbzRKbjNjWXFQZk5vLVpEejlXZWVSNllwZjhaVUNwWURhMDYxR0tqWnpWZGxXa3kzRV91QllYNURfczhCVVJjMGJBeERWRkN0NGhPZ21mZTA0amRSMTZaNkpJZXpsNlhVM2JDTkQzOFQycms1UTA2RkNHRUJvRWF4OXpVZkFhMXBxaVRZQXJFOURlWVFZeDBIMEZtbHdZSC1hR0pCSEw0cktQNlhFM3dScm1vM3ktUFFxSUNBbTNFMkc1bGdQMWg0c2J3?oc=5",
      "name": "NDTV"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2026-12-29-mumbai-progress-5yb8rt",
+   "kind": "progress",
+   "city": "mumbai",
+   "date": "2026-12-29T08:00:00.000Z",
+   "title": "Apurvakriti Infrastructure wins ₹96.47 crore Ballastless Track Contract for Mumbai Metro Project",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Apurvakriti Infrastructure wins ₹96.47 crore Ballastless Track Contract for Mumbai Metro Project",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOanpnWFFFdloxYzZGU3k0eXVhRkNCOUZFWkFDaGNZZjhOS2ctV2gtX1dtNGJxaW5fcUNpQUNLTmxsZHd0VEg1N3IwZlE0alBfdW91aUlvTlNRNG9CaG9JT1pjYk1xUHRnS2dUYU91UE9DRFZYWTY0U1dzRFVTQVhmaXV1MnlFQ1Ftc0dIdG1GR3NnbE0yeHA5WDJpM1B2ZmMyZ2FydHlNU2lTQU5EalJYYzRwY3d3ZF8xTTE3UE9RVDBIOVBQ?oc=5",
+     "name": "Metro Rail Today"
     }
    ],
    "confirmedAt": null
@@ -554,6 +866,11 @@
      "title": "Delhi Metro: DMRC achieves twin tunnel breakthrough at Mahipalpur on the Golden Line",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXFLTXkzbk80azFlYkY5RWdtVGxxdzg1bnBQX29HaWRrUXJ1VWtmYVNKMUROX2Rob3BGc1FEZUMwOTNXWTlCcm1qU05BVm9qSGVuVTM5c3JNaDVNdmlXQzZOV2JSeDZJRkN1Y241WUtEbHYyNjB4dFEzS0lzTXQ1YTR5MU9WQ2VVNU5oNDNmN19tVi1zOXJLS0dJbHViLVNfekVWT0ppTjFmNVNrV1p1S0hNNlZ2dVF1WTdjTw?oc=5",
      "name": "https://megaproject.com/"
+    },
+    {
+     "title": "Delhi Metro completes twin tunnel breakthrough between Aerocity and Mahipalpur on Golden Line: Check all 15 stations",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTFBvOW5vNUlQRW5qaUIxMUVGXzA0aDFYN2xmYy1sZkJ0eHZWaUdSaGlSeUhxY3Z1OXhuaVBrSmNSRVNyaWE2TjBENEk4WU91MUgtbG1nLVpITlZDLXM2SzM5X2p6Ym56SWF0NWVQSTNKMDhmUkhxQ1B6bi1aVmxtYWEwSzBlYmUwdzVnZFVrWjEyYzdfSy1BOEdVYUp4VUk5UFgwLXVteWZvcUVIdl9qU3laak1RMlBOUUNESlZjVkl3VWVGS0I3Mmc3TlpSRVZuYTR3N2hSUjFTRHZrTWJSS01PamcyLTZaWENJQkxPazIxMTFzY0lUTXY1aWs2Yl9kS1ZDUkZaSzNOLW5yOEFmWnRn0gGXAkFVX3lxTFBjalUtX29GUEFnbTZ1ZnBZWDlpUlEzaEQwSDFyMldUUlpEMHRjWmlwSklVRlYxaHNCaTk0TllnUkhxcE1rN1ltc2NxQUxtU3VKN2NoOXlMWGE1aVJfWlhrb1ExY1dPd21YMnFoeTlld3RaSjFTaVJMNTRvRWN5QV9od2FZaTczNHJPQ0w2djZRSHhnRjBUdGdLc29OZWNWcHl2SHQxLWloa3c1cUpoV2ItM1JjYWczNkcxakJMUlFIR2xqczJWSDcxQmlvTklxOTZ0bmlwMzY5blYxcUxYUGlBT0dQZl94bzR6cEoyQk8ybWV4eGxyRW5meFdQT1NndHRvbXFGZDhRcXR0UHctTVduTzlGZXJ3SQ?oc=5",
+     "name": "Livemint"
     }
    ],
    "confirmedAt": null
