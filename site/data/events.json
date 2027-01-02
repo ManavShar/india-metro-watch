@@ -1,6 +1,268 @@
 {
  "events": [
   {
+   "id": "2027-01-02-surat-progress-14yuxy3",
+   "kind": "progress",
+   "city": "surat",
+   "date": "2027-01-02T08:13:42.000Z",
+   "title": "GMRC Awards Rs 311.76 Crore Contract To Extend Surat Metro Connectivity To Bullet Train Station",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "GMRC Awards Rs 311.76 Crore Contract To Extend Surat Metro Connectivity To Bullet Train Station",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMk90QWh3c1RVdnFpenlVRnExMFN3UUp4VHBfTG8ycEdFeDhsZktoM0RISTVvUi1LZHRaaEJoS2NHZ0I3YzFaeXY0dkxiczQ0MEJhYW5jMWFKX0tyLUg5d1IxbENITXRtdml2bEx4S3lXWjRHTkpFUVItMnRVTG5kTjFnSld4OXBKRXJMcTUzbzk5QmtQWWtYS1ltX3k3b3ZDV2MzWEV6aHBfbklVSVBaY3k0Q0lzVW9jdmZPUTZTRzJZb0diZ2p0TWN0LXd6QdIB3gFBVV95cUxPTkVyOXVvWGdrVC00dXhEUHlEWWtNWW9GcE1ZZ0F2cWpUMUFMREFqU2FWUTlDcXI3cEtCT0hoY3h5RW5oQ0d4X2JlNTBndDFpUmhVQWM1M2RrUWUxMjhPRm1LZWxaU1UtX2RUMGRSZ1lHdTRMU0pranRYczFsMDdFZGQ4dG82S0FYMXhZME9aZWhyOEQxNTBIZHFydFlyN2lneVF5Qm1nZWtRbGZQUnFGNGF4ZWVnYlVBWTJLeXJEVmFsU2JqZ2h1Snd3eE0tdXRkUWNYdkpILWJxc3EzX0E?oc=5",
+     "name": "Swarajya"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-02-surat-progress-1dow4hl",
+   "kind": "progress",
+   "city": "surat",
+   "date": "2027-01-02T06:11:10.000Z",
+   "title": "LCC Projects Secures ₹311.76-Crore Surat Metro Phase-1 Extension Order",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "LCC Projects Secures ₹311.76-Crore Surat Metro Phase-1 Extension Order",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGY5T0l1TlVRcExSUVM4Y0tjY1FyOVMzRzhETVZWXzktb1V6SUJ3ZVkyS2NlSXpxMmc0ODV3XzJtOFh5eXVEcDRDb2dzR1EtVTN3Wno3djJIcERscFFvcXFfQ2N3ck42RzRXQWN2VVh5VC10MU5qQlFOWWlScGlINXFQbHRLR1RQT3lYYjE4eGQ5LXFOc3dmRkJDUQ?oc=5",
+     "name": "Sahi"
+    },
+    {
+     "title": "Surat Metro extension gets ₹311.76 crore contract",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPal8yU29lX1dtWE55V3U2NTRLOGNROEtxTzlBSzJOcngzdENVZGdrYm1aRUo1NTJmNG00SURVb1JtM0pSaTQ4by1qeWdxMmprUlo1T2ZmMDJWR3dLdHoya0JkbjFxSnhJc0lKSFl2UUVRT2ZoX3Buc3FyNjNOV2hELVZUeVk?oc=5",
+     "name": "Urban Acres"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-02-delhi-progress-13o7aee",
+   "kind": "progress",
+   "city": "delhi",
+   "date": "2027-01-02T04:41:19.000Z",
+   "title": "Delhi Metro Yellow Line Delay Hits Morning Commuters",
+   "lineKeys": [
+    "yellow"
+   ],
+   "sources": [
+    {
+     "title": "Delhi Metro Yellow Line Delay Hits Morning Commuters",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zZTg2bUN1VmZuUm5lb2cwYnpOQ2MxZk5yVHFhTWpMcks0SUdZN0c1QnpuY3h4VEQ1S1BtS2gybmNCeEhRRHZnOVdhYjRQOFFPbjF3MGJHRXl4VzBVdDFiaGZjQW5xelRoOTl5Y3JuYjk1cmFHLWtIUWRB?oc=5",
+     "name": "Urban Acres"
+    },
+    {
+     "title": "Delhi Metro Chaos: Yellow Line Delay Sparks Rush-Hour Nightmare, Passengers Slam DMRC",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNnZoQmNSSEFNRV96NmprbTQtM1I1VDVIdXNtOWw0UjdIUXZhODZraG1lNTN5TndRVS1KVlVXUGtZckxjWmRaVWw1eEd1R0RGVWN2UkR3NUZSUzJDdnB3aEZjSkl3bDVpUmFHLU01YWg0N05SR0xjMW5SVjQ4d2gtdGdDWkQ1NVprTXJCaElBNXFPZy1seW03dmdYYUY3M1JfUmV2bUlFU3o5OVFpaE1SbDhYakVfNklBZmxhNTNuYUZwRXpVZ09OR3VsV2ZFZXhYalHSAdcBQVVfeXFMT3FEUHAwd2FYaTdBTHM3MWhfRmdqaF9QTDA3UFBaQmh4aHdRM3QwRUZQWlJQZlpIbDhXX3BmY0hENXQ5djdGOXJabW5FY1pMbTNwV2FnemxqYXpDa2IwTjV5eGNmYTBhMmtQUHBOS095ZERIcXpZUHlyOG4yVWJXdGtIeWxWTmN6RDB3TU16VXV3NDlva01UZk5aQW5veUF6TGh4cWczcnl6My1rR1ZHdm5JRTZQV2FNRHJPeEpyZV9yYXVyMm1pbkk5R2J0V0M0Q01tamlCYzA?oc=5",
+     "name": "Times Now"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-02-chennai-progress-69dmvl",
+   "kind": "progress",
+   "city": "chennai",
+   "date": "2027-01-02T04:35:04.000Z",
+   "title": "Chennai Metro Sets June Target for Two Key Red Line Sections",
+   "lineKeys": [
+    "red"
+   ],
+   "sources": [
+    {
+     "title": "Chennai Metro Sets June Target for Two Key Red Line Sections",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05VzFsOEtvLWRKaFduOXNCeWo2NG5aZGVSZlNHTFFLNnNzYnNNUHF3VDcxUERzRUFfUWRTWWRKZ0d3OW9VX1J5MXdMRzZ4ZVJ3UGRWTTU4UHJjWEExdVNPcEhxZzZpSktENy1oWWRjSHAycmhzQ3I2S3lR?oc=5",
+     "name": "Urban Acres"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-02-delhi-progress-dc9yfp",
+   "kind": "progress",
+   "city": "delhi",
+   "date": "2027-01-02T02:10:15.000Z",
+   "title": "Phase ll of Delhi Metro project gets approved",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Phase ll of Delhi Metro project gets approved",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmJpTm9oUXAtb25RVXZtb19GS0NMb2tlNjRTcElxeHpvUFhZRTNyY2lrckF6WjF3R1FPcXhDWFBsdjdoamdLekdzLV9FLWVpZ1Z5NDdYYjVjZU5OX3pPRlRmYTZocUhTZW85ckxNcjJHVmNfRUV1SDBSdFoxYzlDd3NGQ2s1TGRsNHRZ?oc=5",
+     "name": "Projects Today"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-01-mumbai-progress-gu75g",
+   "kind": "progress",
+   "city": "mumbai",
+   "date": "2027-01-01T22:33:18.000Z",
+   "title": "MMRDA proposes Rs 660.84 crore double-decker road and Metro corridor",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "MMRDA proposes Rs 660.84 crore double-decker road and Metro corridor",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc3lWSjFBc0o3WTZULVdUY2JuU3dYVEJoTkNQNnJxU09ERld6V0FjUlUyRVp2QzJIb1JYbWx0OFNSVG03Q0NzUmpOV1V0QS1uYVl1UE1qNWptRXBxWlR5Q3Y0RWh6S1BhLXFRc3hKWm9JQXN1U1pKNC1MQ04yc1hZSWJLcFZUSUEzM1cycjZoaXhrS2lVeUpERTFkOE96NmxGaWUwdVhBNi0?oc=5",
+     "name": "Projects Today"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-01-bhopal-progress-121pazp",
+   "kind": "progress",
+   "city": "bhopal",
+   "date": "2027-01-01T21:58:09.000Z",
+   "title": "Central nod for DPR of Bhopal, Indore metro rail projects",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Central nod for DPR of Bhopal, Indore metro rail projects",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFN1a0tIUkNUY3V0Y29jWDZER3lQQzVuZTh3c1o3U3dGMlUwWnpmanQ2T2hJeWhla2ljeTMzdG9kdUVfZFY1ZGxEWGVaa0FFUVJrOW9HNk0xcDFLeFBnLTFHUHhfNC0wVEdFU1UwWGR2TDBfU3R6a1VPZDJNR0lwSGRGbU4wYWZydXNEanVKMjdlWDNHOTVCem9n?oc=5",
+     "name": "Projects Today"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-01-bengaluru-progress-ict9qc",
+   "kind": "progress",
+   "city": "bengaluru",
+   "date": "2027-01-01T18:24:00.000Z",
+   "title": "Bengaluru Metro Fare Hike: Namma Metro Tickets Likely To Rise Up to 10% In February Amid Expansion Works",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Bengaluru Metro Fare Hike: Namma Metro Tickets Likely To Rise Up to 10% In February Amid Expansion Works",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWjZjalVFNzFKbnBIYlNoNVJtNW42cklzUGU2NWloeDZGRWExR2FHSmtYNVBmc3A5eXd5cHI0Y0s4NUdMNUVrOHcxWFlCNTNJUkFyMnhaajEza21CTENfWnZlcWt4N01tbWQ2SFV4eXFpbW5JZE10SHVRTmNQNE5EOVRYM05QcWRfRDBVNVdxeTV2Q3JUZUpqbWxTeWYya3NIa1oycnhreXNGcWFtOWlDeTlaMUhVTlRQSVZVZGM4b29uRHJCNmN5VmE3Ml9mWUNLZmRCTk1tWk9aTVJuLUl1LU82d2lzcmZJSnpjMHJMWnphcHfSAfoBQVVfeXFMTmJEZ0k3dVhHNkNyWDFkMF9Nd25HZFZMQWYyRDRjVU9BUmR5VGVqNzZqaENqTndzcXctNEtYNFdseTJBVU9ZN3U4QnBUYnZJQmZNVXoxc1JyN1haUGdwR2ZTVEhuNUN1bkNtT0ItenRTNzBGSUZNSlZqcklKNGY1LVhLVW0zZmVncm1WZDd6TnJZcV84MmFlZXU2V3hTS0xGc0Vpa2p3Z3c4SUlKZmZWb0tJSHFhMmpsQnZZdzFvdGJqWU1RY1hMM2tqWTFfdWh3empXLUxkR1pQeVFhRmZEYVdPM2FTXzJsUGREX1pSLUZkZ3RiSkVtMF9sUQ?oc=5",
+     "name": "The Daily Jagran"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-01-mumbai-progress-1ew1z84",
+   "kind": "progress",
+   "city": "mumbai",
+   "date": "2027-01-01T12:53:01.000Z",
+   "title": "Maha Metro Invites ₹299 Crore Tenders for Thane Ring Metro Depot at Kasarvadavali",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Maha Metro Invites ₹299 Crore Tenders for Thane Ring Metro Depot at Kasarvadavali",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFckZrU21idXBjU1pObmxuNmd1NGRnYWN6OU94clkwZDNuazZfOEp6d01WcG5zZ05SZXVtcTdMaTF4SUxtVW9hSkE1ck92M2xnV2RRWnp1b3pmd2NxYl9LbW5ldGVfM3JDTVBQWTIyTXZMaVQ2WndOVg?oc=5",
+     "name": "Metro Rail News"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-01-delhi-opening-kxw078",
+   "kind": "opening",
+   "city": "delhi",
+   "date": "2027-01-01T12:17:20.000Z",
+   "title": "PM inaugurates first section of Delhi Metro Magenta Line",
+   "lineKeys": [
+    "magenta"
+   ],
+   "sources": [
+    {
+     "title": "PM inaugurates first section of Delhi Metro Magenta Line",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTlBLN3pnS1V1T3ZGR2NzS1poRnNHeGJZU1AyODB5NHF0Rm00YjBlZUZqbm9DSmMxYWluaEt1bkZLZmFseHE4MGVNWk9Fc2Y3TjNIWE03bDFjdUExanFaMkVmajJ3cnQ0VnpNSzlMOW82U1E3dk56SUxZMWowNmNPZVFpSUdpcUdQZnVSclpnV2dVeU1PWnZrNDRn?oc=5",
+     "name": "Projects Today"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-01-mumbai-progress-17jh4bd",
+   "kind": "progress",
+   "city": "mumbai",
+   "date": "2027-01-01T12:15:52.000Z",
+   "title": "Cost of Mumbai Metro 3 project escalates by Rs 10,000 cr in five years",
+   "lineKeys": [
+    "line 3"
+   ],
+   "sources": [
+    {
+     "title": "Cost of Mumbai Metro 3 project escalates by Rs 10,000 cr in five years",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb3RfZ3VLQ2NjZGhwak1YRXR3a2xDaXBNcnQ3MExuektYWjR0bTc3TGJWbHV3UnhiWGFHY0JydEdsZ2VPSmk2VWZxaE01alhjbGxyS1dnRm93andmaUs0eWNvSUJVeDZGVGo2X2FwYTN6eHNKRzNrTlAtZUg5cnNwSk9iMmxuT1hFNXgwTXV4T1UxMkM2YTNKLXZUcHVQOHEycERsMXNXcTRvd3M?oc=5",
+     "name": "Projects Today"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-01-pune-progress-dkfdh2",
+   "kind": "progress",
+   "city": "pune",
+   "date": "2027-01-01T11:25:31.000Z",
+   "title": "PMC Approves ₹6.76 Crore For 4 Foot Overbridges Linking COEP, Sancheti Hospital & Metro Station In Pune",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "PMC Approves ₹6.76 Crore For 4 Foot Overbridges Linking COEP, Sancheti Hospital & Metro Station In Pune",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU3FodVUyWmN1VS15OUZEWDBHb1ZOc1V4RmtMNGJXLW9OYWplM01wZHUzSVowc3ZJVnk5blFkcVptQWY0a0FCRVlTNmx5aXZuQ3RkSENGcFozdjViMXMzTUw3N2JPWXBxYlBhOG82dC1yaURmeVhTVW1QWFRBamJMTXNXVlFaUjNrNVNCU3hDaDN0QXJJR3RQZVY5eVAxc2c1c0xQS3EwUi1lZExMTEpjMGxsVWQwS2hlOTB4MWpUWTlLVEZ4enMwZ1JsM1JJWDhG0gHWAUFVX3lxTE5BekR6V2pMaWtESW5vaGZkMkl6dV9GTHh1b0UzQ3EtRVJWYUkybXdTc2QzdWgzRjFHWm4xRlFuZXlsekJBa2tkb3d4WURScGdJNkRfUndVSUpfODBmeTRUNzhGdnlBN0FSLXYxbHB2Yi10b09yVXdEZGNCN0J6R0RQU1ZDcFRlTW1UVjlRNGhoeVpqejJOTjNVRGlfWWVZNl8tal9MUm1BZ19kWko4Sm5Kdmg3TWg4UlhRd0I4RHQxUWxFQVhFSkFvXzhOYUNwZnFHZWJwVnc?oc=5",
+     "name": "Free Press Journal"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-01-ahmedabad-progress-6cywyw",
+   "kind": "progress",
+   "city": "ahmedabad",
+   "date": "2027-01-01T11:15:08.000Z",
+   "title": "Ircon International Wins ₹919.63 Crore Ahmedabad Metro Contract",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Ircon International Wins ₹919.63 Crore Ahmedabad Metro Contract",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQakRxakp5cXpkVkFKVmg5MVJVU3Z2dFFjb2RBd0R4UmJhaWVmSlBCSUV6UjJTcjE1UEVFYzh5R0hMYTE1aTZWMk5UOXFiUVdILUxaVlYwa0hfM0QwX2NFTmluZ3VjOEhUaFkyc2g1c0NjQ1JKazM5dE1HNnVZTVVLdkhqU2pDSDBE?oc=5",
+     "name": "Multibagg AI"
+    },
+    {
+     "title": "IRCON-Patel JV Bags ₹919.62 Crore Metro Contract, To Build Seven Elevated Stations In Ahmedabad",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUhubjlLYW9US2wwdWhsbUZsam4zZ29weTd0OFBpSzhQaGhQVWFHRWNEVUQtdUVaSkZtZTZOTHY3S1lrNzRZdVJ2Ykp6VHBUZ0pSQzRNZWEyRmhEdlluVEdONjRLbW9GR3RmZE5NVU1waUtXUVFMQjFYX1hvZlJlNllNWmN5Y1E1MF9QdFdrd2dJWDBtMmZEVkVJeEprTFY3U1BVRXhXTTBMOTJscHpVZ1l4V3JmQ1pGM0FiRG1IbHZqdnRrU0xHV0NIY0EyQdIB0wFBVV95cUxNRWlTWW1VM205RURwcDRnaGtFVk1jano3em9mX3V2V3Z6MnhwU05HMUpLcFNlbEJYTXlaajV1aGJaX0p1bGExR29UYlM1TzQxY01GQ2hyTG1CUU90c3Z2ZjJ6YkVibmVuSndsRHFjTG1seWVEXzVrd3hlSkpWQjNXaURDNVhTUlE5VVJfeC0yZnpkZkpxM29WMmJ4Mjh4QV9qUWE5dXI2ZWpIUDBHQldHeURHUmV1SkhZUnk4V2ExbDJjNjJlYlo4azExcnY3eThBUHFB?oc=5",
+     "name": "Free Press Journal"
+    },
+    {
+     "title": "IRCON wins ₹919.63 crore Ahmedabad Metro viaduct contract",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zWFN2bXVmc09VMXNXNXdFN2oxaHFnVmpTQk4wb1haMERmM3VMXzN0eC1ZSWRfSmRXSVE3QkhvQ2xIaUluX05KRWtqM3lNTDVBOWNFRFFMclI1OHN2ZVdpcngzZnRySEl6NnFUdw?oc=5",
+     "name": "NewsIP"
+    },
+    {
+     "title": "IRCON-led JV secures Rs 920 crore Ahmedabad Metro contract for elevated viaduct construction",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMEptR09iT1R0ZG9FWGotZUJiUktYVVowS2NnckJ5VDM2NHh0bFIwaEdQMUFoT1Q1NmFOZUlBb0Nvc24xUTlGeTBibHpxbGZFT21hUUlrSU94T2w0MURYSnZ2bmxVcjFoZlZsUTVmVC1KZ0ZEWmYxMXo3d0t2RFNzeE1veW94ZHlSeGFhMTZpU3lBSWRkbHpfYld3VmxYc3ItRjF6eFZWSGVUWU13NF96ZXZrbF96WFBXeWtUcU1BN1pUT1XSAdABQVVfeXFMTnFFTVVwMlluRElFYkRSN3ZzeEg3MVk3aFNZSlFHQ3dlZ1B1OW5SWmxINVdfR3JjR1NNYmJPczNKanBQTkJscVV6R3NKSmxJb0hIUy1HZlBPRHFQZ3dLUkFnNU5hMjRvTDRnWnRjRzBCbEpicmpFSkwyMktwQ1h3RDZGaUo3QjhPclcta3Z6TEU1UjB3RUdLc1RHaEdOeTBMWWU0c2xPRkpmQ2lMcHcxNTFYVkFTaVRLS0tSQmUyV1IzcW9QUTh5ZF9LMzFOOVZsTw?oc=5",
+     "name": "PSU Watch"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-01-patna-progress-1pyr6r2",
+   "kind": "progress",
+   "city": "patna",
+   "date": "2027-01-01T11:09:52.000Z",
+   "title": "Patna Metro To Open Khemnichak Station In January 2027, Expand To Mithapur By July",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Patna Metro To Open Khemnichak Station In January 2027, Expand To Mithapur By July",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMUt2Vk9FeDZXa2w4V1dqaC1uZjZCUHlJNkJpVXlCUEJlWC1VLWJkS1RRMGR1RTdWcnJZWVdsVDIwWTBnUm9HWDk1VERidUp3bXhCRjRUWXo5Umw0c3BKbE50V2tYeU52SXZJQndxTXgzUFloUzlpdDROVmVYQXFDWENhclhmaDIx?oc=5",
+     "name": "Patna Press"
+    },
+    {
+     "title": "Patna Metro Khemnichak Station to Open in January 2027, Mithapur Services by July",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM3VscEVqeUJsbm1kUU0xbjNIRGtJQVd0ZHgtX3hJR3BxUVB3dnVmTjY5b3p1VlFQUmJSNHA2LUZ3TUMwZWl4czFXVjh6Szl6OEc2bFBpcW9MQ3YyNFJDUmRpZzc5ZjR0MDFWeXFCUUp4TmxQM0dvMnI4aE1hcWp5dGhkNmRoQ3ZJZldCdFR2U015cTdnaXQ2cnJWN2UxaE3SAaQBQVVfeXFMTXZMd3lWQzVDQjk5WmlYWXUteU9BZ1F4cENKcnM1RVFKWWZNYnRMYmZWR0dpMzVCZlo4SE1SZUZLLTNrNE9iaWVSMkFXZUtiZHRmbUVHNFZyVjNhNlMyLV9rVHg4Wlp3ODg0b2dlc240dHJPSldfLTlFTVV0ZC1KY2dNUlBpSEdGazQwTmxxbXhMOEJKTkU4Q200Vm9mWFBZZFhJbXE?oc=5",
+     "name": "Newsd.in"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
    "id": "2027-01-01-ahmedabad-progress-q70442",
    "kind": "progress",
    "city": "ahmedabad",
@@ -12,6 +274,37 @@
      "title": "LCC Projects shares jump after JV bags ₹601 crore Ahmedabad Metro contract",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeTk1WGR5X0s5bkhsbUQ1LWs5ZzhOQ19lNmRaYW80b1h5UXFyVkN0YWdkX1hNUC05a3NnVTZzMGM4R0wyV1RUaXhBeDFPc0NiQjItZ3BnQ0VEalA1M1FYX1dmNXhTVEJpVFZMS05MRUVMLU9oNDJMaEszNGtsU0Qzcmlic0s2LWZmMkI4bEhqcTV5dVg3bDFWalJNc2hKeU1ENGVWeFRmSHR1QmwyU2FRU1JsdjNJQXNmLXFuTzh6azRJaFRQSERJRE1RU3RhTU3SAdQBQVVfeXFMUGEwTUw5ajZrYng4MFJaT050NTBqRXVPckN4UWZyQjdlQTdrTTF4azVaZjY2MHFMNVhyb1hRd2U1dzBSb3FFNmpFSUpxMHN3eFpGSTNjVS1VbkZBMldkbjdxZjV6NjhQMEh4VnNCZ0lvNUpiTFFjRnZnaUxpMGxTNHVJbXVGMHVrNG1VRFRxcEg5SGlva1hjUGs4QlBMMk9YeHJzNXFWTzFMNXZMNVV5a0xMaWNtRGladGFuNFg5SW0yejV1akFJR3BUZk16c2xLT1BfRUc?oc=5",
      "name": "CNBC TV18"
+    },
+    {
+     "title": "LCC Projects shares jump after JV bags ₹601 crore Ahmedabad Metro contract - CNBC TV18",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVUdGMXN6Z1NEQ0o0bUx6Tno0NzR5RlRMbTdFSWJJUEVhczBFQXNBOFFZSUdJUjgzMHR0TDNBZjZpMV9OUjRiTzJWc21qNEVrSzlkbE9TSXM0cWJDSVE2dVM4ckNEUkEtaVoxbmN6bV94MEt3MzM1LW8wTGF2SmNtUzJNYlo1ZzVPOTJSTTJkMzFHME44aHJ6UWdWZURpdkVGRzRFNjFGUW1VYzRmQVJyS0FXaDl6UGZ6?oc=5",
+     "name": "LinkedIn"
+    },
+    {
+     "title": "LCC Projects JV Wins Rs 601 Crore Ahmedabad Metro Contract",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQVFNT2ROYkJBRU1KYXE3b1pGUDExNUJWSVlsXzdmYTNfc0lob0hJd1Rlck0tanlzc2stQ1R0S1o5VVE5bzFzcEQ1Sm9XdDJ3ZDdYdlNtNGtDOC02THdyT21vYjJiclZjM0oyWkRpdlRrNmY4Y2pQMXlZZE1VRGp6S3VwRjg0Ql9rdndiV0NqNnpvdw?oc=5",
+     "name": "Equitypandit"
+    },
+    {
+     "title": "Ahmedabad Metro Phase 3: ₹601-Crore Contract Awarded for 8.68-km Corridor, 5 Stations",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLW52S004dWlOeWxOZGlwSUY3ZkhzZGlzVnZLNC1PSF9YZENBS0ZUUGI4RlpNZm80cERsZC12ODlmQ0RhUEFLWTZuVktCMmROa3hqZk9LM0ZSbV96WEMtTXp5NFVNSG9FX3NheGRnMkVWM0l0T3JfaTVpNUhGZ2lYYkxhX2g0YmhLQ1FCR3RsNzY4RFp4Q2FPd201clRnTjVqQ0swODJNWEl2US14MUdBR2t5dWc0MEhCMWpnU05NaWJmSWlIbmc?oc=5",
+     "name": "DeshGujarat"
+    }
+   ],
+   "confirmedAt": null
+  },
+  {
+   "id": "2027-01-01-chennai-progress-1plfxjc",
+   "kind": "progress",
+   "city": "chennai",
+   "date": "2027-01-01T03:49:40.000Z",
+   "title": "Chennai Metro: Koyambedu - Alandur Phase 2 Line Targets March 2027 Opening; Trial Runs Likely in January",
+   "lineKeys": [],
+   "sources": [
+    {
+     "title": "Chennai Metro: Koyambedu - Alandur Phase 2 Line Targets March 2027 Opening; Trial Runs Likely in January",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EZ0hQSHNZOHdfLV8tZU1BcTFncVdPZk9ITkxZaWFzaHJZOUhRX3lOTW5NbDBzTUU4aHo1bG5RR3BoX0x3WVVFWFFiSC1Zd0lhRnV6dWVkZWE3V25wS2JpUWtVVnlBMFRzYnFVTzV4V0w3NndnR2NmTHRn?oc=5",
+     "name": "LiveChennai"
     }
    ],
    "confirmedAt": null
@@ -44,6 +337,31 @@
      "title": "Delhi Metro Extends Timings On New Year’s Eve, But Not On All Stretches",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTWJWRkoxMnVVOG9NNlc3UFZVdFhkUVFvY0NxZUxCSGl3RDNsSHVhN290WXh5aHFlb1ozbzBYbnBRRUFCWlJnNGVwMXpVcUItSzNoamRMeW83cVFzYVZlNWE1SE5PSnNvUWJQVkk4OENFZU1SV0dPenpseF96NWNKeURiZkdXclNieHg5eUdPYnVBTkZHWWhRNXpOOUNHYzFBcGFnZ3R4bGwyS01kQlA2MDh3?oc=5",
      "name": "NDTV Profit"
+    },
+    {
+     "title": "New Year's Eve: Delhi Metro Extends Train Services Till 1 AM. Check Details",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzhsUG5fbHl2Mi05akx0aTRuOS1zMk1zVVNGd1lYRmtEaDNZcnpRVVRiVWFIVFpRYkJvT2NETHlmSm5YSDZwSFV1RHB3NXFBT1F5VXBNa1Q1YnlkOTJySkdvVzFMTjRUMHVzdk5LeXVCemhlb29ldGJEZ0lTTmZfd3ZCRThzcDlQQTFDakJjM1VEY2tibS1MSkJUXy01QnMteDBOa3MyaXVydmRldmZuRU5fWdIBuwFBVV95cUxNVExaYzZXdUlwMDF0dUYwRW1JRE5TRTBsTE9mM0pOTXNkdVpwZnM1NFFPcVNYb0VDQnFlRVo5dnpyOXV4TGw0QzJBcXo2a1UwSmhHWnhsREFvU2huR1U0V1Y4YlRIUDBXbm9ScmUzbk9SU3RUam8tUWJuQU94amxfU1RHanZENHZHRzFjbXR2SDg0eXZhNkhxRk9KVXJDRHQ5cDJ3NVEzZmxzSGRma2ZHR0xsdFctZ0NCeEZF?oc=5",
+     "name": "NDTV"
+    },
+    {
+     "title": "Delhi Metro Services Extended Until 1 am on New Year’s Eve",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85V2dyblhnc0hydlZGX0pYbF9QeWQtS2dDdWJHanlXWVhzRVYtVGRUbG8zWGtjMlF2bVFYUFp4NEgtWUlTbzBjb2haVkppMTlEN0xUTGVoLWZPRmJ6OE5ySjRPN2hNS3lMTnFoRHNoYkI3b1F2cU14N0JR?oc=5",
+     "name": "Urban Acres"
+    },
+    {
+     "title": "DMRC extends metro services past midnight on New Year's Eve",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSjY2OTFhb1Y0eTljMXJ6T3RMbWFWYjQ3ZlA4cVRPOVhyVXJQMUcwUmFiOGhjdERMeXJ4NzctbTZNVDYwNW5FcUloYUtfb1JOdTVfN2ZYV19CUFVONFNqakstQmYtNDJHN055SzVHOTFNUjNLNTdiVUdiYk1MMDR4WkFPbTdJZ2RQODQ5Z0FXc3M4MlVUYUV1eVdiR2pmbzAwNHdlMk90NURkQ1E?oc=5",
+     "name": "The Hawk"
+    },
+    {
+     "title": "Delhi Metro extends New Year's eve services till 1 AM, check routes excluded",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0ZRTjNxZ1BSRjY5bm5aZC0yNDg5OGpiYm0yWHVNQWhxVm5Ca0NQaFlqM3l1OGFwTlRaSFp0eGgxN3VabnNaM201d21TSUFyakVRZkc4UElHcVBQR000ZVpkZkZUN3FDMlhyZ25VcHkyejIwRWY3RlBLbmlOYWk1TTNSMUw2bmpqR0dZcWRNNk1QYWhMclNjZ0NIQnE4V3kwSjctMVJfOHBXLS0yTWpEWkhFckJ1UQ?oc=5",
+     "name": "Indiablooms"
+    },
+    {
+     "title": "Delhi Metro extends services until 1 AM on New Year's Eve",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XbVZ5aDMwcXVxbnZwa3Bva2I2a0Y0ZFBQMGYzSXpRTE01dlYyWnEzWWNTelktMjN6aG00NG0tS0ZTVHBPY2VXaTIzaXBibHpXYlFRNFlGeE4zbU43dURpcTJSbGjSAWpBVV95cUxNYVN5UzY1MVlKbE9wZlFxVHpUSEQtUk42TkVvUlU4N01YVDZIV3d5M0lLdnRUS2Z1eWtNdnA4cTd1QXpTQWxKYWNwUk5xLU1jS3pncjB0Tng0M0xFaHJCb2d6U1hQVEtYN1dn?oc=5",
+     "name": "The Uttam Hindu"
     }
    ],
    "confirmedAt": null
